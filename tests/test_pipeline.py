@@ -18,6 +18,7 @@ from __future__ import annotations
 import json
 from datetime import date
 from io import BytesIO
+from pathlib import Path
 from unittest.mock import MagicMock
 
 import pytest
@@ -321,6 +322,74 @@ def test_per_host_cap_calculation_from_runtime_budget(cfg):
     assert pipeline._per_host_cap("rdap.gmoregistry.net", cfg) == 300
     # Per-host concurrency override → 900 × 5 / 0.4 = 11250
     assert pipeline._per_host_cap("rdap.fast.example", cfg) == 11250
+
+
+def test_per_host_cap_fixed_ceiling_applies_only_to_listed_host(cfg):
+    """max_candidates_per_host is a hard query-quota ceiling: the listed host
+    gets min(derived, fixed); every other host keeps its runtime-derived cap."""
+    cfg = {
+        **cfg,
+        "availability_check": {
+            "max_runtime_per_host_seconds": 900,
+            "global_cap": 15000,
+            "max_candidates_per_host": {
+                "rdap.quota.example": 90,
+                "rdap.slow.example": 5000,
+            },
+        },
+        "api_min_interval_seconds": {
+            "rdap": 0.4,
+            "rdap_per_host": {"rdap.slow.example": 3.0},
+        },
+    }
+    # Derived 2250, fixed 90 → 90
+    assert pipeline._per_host_cap("rdap.quota.example", cfg) == 90
+    # Derived 300, fixed 5000 → the smaller runtime cap still wins
+    assert pipeline._per_host_cap("rdap.slow.example", cfg) == 300
+    # Not listed → unchanged derived cap
+    assert pipeline._per_host_cap("rdap.other.example", cfg) == 2250
+
+
+def test_bucket_trim_honors_fixed_ceiling(monkeypatch, cfg):
+    """A bucket above its fixed ceiling is trimmed to it, and the stats report
+    that ceiling, so the run never queues more than the registry's quota."""
+    from scripts.enrichment import rdap as rdap_mod
+
+    monkeypatch.setattr(
+        rdap_mod, "resolve_rdap_host",
+        lambda name, _c: "rdap.quota.example" if name.endswith(".biz") else "rdap.other.example",
+    )
+    cfg = {
+        **cfg,
+        "availability_check": {
+            "max_runtime_per_host_seconds": 900,
+            "global_cap": 15000,
+            "max_candidates_per_host": {"rdap.quota.example": 3},
+        },
+        "api_min_interval_seconds": {"rdap": 0.4},
+    }
+    cands = [{"name": f"tideblock{i}.biz"} for i in range(10)] + [
+        {"name": f"coppernest{i}.org"} for i in range(10)
+    ]
+    final, stats = pipeline._bucket_and_cap_for_availability(
+        cands, cfg, today=date(2026, 11, 29),
+    )
+    assert stats["rdap.quota.example"] == {
+        "before": 10, "after": 3, "cap": 3, "throttle": 0.4, "workers": 1,
+    }
+    assert stats["rdap.other.example"]["after"] == 10
+    assert sum(c["name"].endswith(".biz") for c in final) == 3
+
+
+def test_production_config_caps_biz_and_only_biz():
+    """Guards the 2026-11-29 decision: rdap.nic.biz 403s after 100 queries,
+    so it is capped below 100; no other registry has a fixed ceiling."""
+    with open(Path(__file__).resolve().parent.parent / "scripts" / "config.json", encoding="utf-8") as fh:
+        prod = json.load(fh)
+    fixed = prod["availability_check"]["max_candidates_per_host"]
+    assert list(fixed) == ["rdap.nic.biz"]
+    assert 0 < fixed["rdap.nic.biz"] < 100
+    assert pipeline._per_host_cap("rdap.nic.biz", prod) == fixed["rdap.nic.biz"]
 
 
 def test_bucket_overflow_triggers_random_shuffle_not_length_asc(monkeypatch, cfg):

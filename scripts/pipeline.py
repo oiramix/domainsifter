@@ -797,15 +797,26 @@ def _per_host_cap(host: str, config: dict) -> int:
             = floor(max_runtime_per_host_seconds × workers / throttle)
     The floor ensures we never schedule a bucket whose math implies running
     past the budget.
+
+    A host listed in availability_check.max_candidates_per_host gets the
+    SMALLER of the runtime-derived cap and that fixed ceiling. This is for
+    registries with a hard query quota rather than a pace limit:
+    rdap.nic.biz answers 403 after exactly 100 queries per run (2026-11-27
+    and 2026-11-29), however slowly we ask.
     """
     ac = config.get("availability_check", {}) or {}
     runtime = float(ac.get("max_runtime_per_host_seconds", 900))
     throttle = _resolve_host_throttle(host, config)
     workers = _resolve_host_workers(host, config)
     if throttle <= 0:
-        # Degenerate: no throttle means no cap (defer to global cap).
-        return 10**9
-    return max(1, int(runtime * workers / throttle))
+        # Degenerate: no throttle means no runtime cap (defer to global cap).
+        derived = 10**9
+    else:
+        derived = max(1, int(runtime * workers / throttle))
+    fixed_caps = ac.get("max_candidates_per_host", {}) or {}
+    if host in fixed_caps:
+        return max(0, min(derived, int(fixed_caps[host])))
+    return derived
 
 
 def _bucket_and_cap_for_availability(
