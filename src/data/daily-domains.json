@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-14T12:59:17Z",
-  "domain_count": 220,
-  "today_count": 19,
-  "carryover_count": 201,
+  "generated_at": "2026-12-15T12:57:33Z",
+  "domain_count": 223,
+  "today_count": 17,
+  "carryover_count": 206,
   "domains": [
     {
       "name": "creativemanufacturing.net",
@@ -32,8 +32,8 @@
       "rdap_expiration": null,
       "availability_verified_at": "2026-12-13T09:58:47Z",
       "first_seen_date": "2026-12-13",
-      "last_validated_date": "2026-12-14",
-      "days_listed": 1,
+      "last_validated_date": "2026-12-15",
+      "days_listed": 2,
       "cc_source_domain_count": 93,
       "cc_backlink_history": [
         {
@@ -96,8 +96,8 @@
       "rdap_expiration": null,
       "availability_verified_at": "2026-12-08T11:44:58Z",
       "first_seen_date": "2026-12-08",
-      "last_validated_date": "2026-12-14",
-      "days_listed": 6,
+      "last_validated_date": "2026-12-15",
+      "days_listed": 7,
       "cc_source_domain_count": null,
       "cc_backlink_history": null,
       "verdict": "Caution",
@@ -106,45 +106,6 @@
       "snapshot_category": "legitimate",
       "snapshot_classifier_version": "v3",
       "phase2_reason": "real words, vivid meaning"
-    },
-    {
-      "name": "oneloveeducation.org",
-      "tld": "org",
-      "dropped_date": "2026-12-14",
-      "wayback_snapshots": 1240,
-      "wayback_last_snapshot": "2026-02-19",
-      "open_page_rank": 0.0,
-      "cert_history": true,
-      "previous_registrar": null,
-      "score": 55,
-      "registrars": [
-        {
-          "name": "Namecheap",
-          "url": "https://namecheap.pxf.io/WO655J?u=https%3A%2F%2Fwww.namecheap.com%2Fdomains%2Fregistration%2Fresults%2F%3Fdomain%3Doneloveeducation.org"
-        },
-        {
-          "name": "NameSilo",
-          "url": "https://www.namesilo.com/domain/search-domains?query=oneloveeducation.org&rid=36a0644du"
-        },
-        {
-          "name": "Dynadot",
-          "url": "https://www.dynadot.com/domain/search?domain=oneloveeducation.org&rscreg=domainsifter"
-        }
-      ],
-      "rdap_status": [],
-      "rdap_expiration": null,
-      "availability_verified_at": "2026-12-14T10:12:30Z",
-      "first_seen_date": "2026-12-14",
-      "last_validated_date": "2026-12-14",
-      "days_listed": 0,
-      "cc_source_domain_count": null,
-      "cc_backlink_history": null,
-      "verdict": "Caution",
-      "wayback_unknown": null,
-      "wayback_unknown_attempts": null,
-      "snapshot_category": "legitimate",
-      "snapshot_classifier_version": "v3",
-      "phase2_reason": "education nonprofit, inclusive brand"
     },
     {
       "name": "concernedhomecare.com",
@@ -174,8 +135,8 @@
       "rdap_expiration": null,
       "availability_verified_at": "2026-12-12T10:28:00Z",
       "first_seen_date": "2026-12-12",
-      "last_validated_date": "2026-12-14",
-      "days_listed": 2,
+      "last_validated_date": "2026-12-15",
+      "days_listed": 3,
       "cc_source_domain_count": null,
       "cc_backlink_history": null,
       "verdict": "Caution",
@@ -213,8 +174,8 @@
       "rdap_expiration": null,
       "availability_verified_at": "2026-12-12T10:08:43Z",
       "first_seen_date": "2026-12-12",
-      "last_validated_date": "2026-12-14",
-      "days_listed": 2,
+      "last_validated_date": "2026-12-15",
+      "days_listed": 3,
       "cc_source_domain_count": null,
       "cc_backlink_history": null,
       "verdict": "Caution",
@@ -252,8 +213,8 @@
       "rdap_expiration": null,
       "availability_verified_at": "2026-12-11T10:15:53Z",
       "first_seen_date": "2026-12-11",
-      "last_validated_date": "2026-12-14",
-      "days_listed": 3,
+      "last_validated_date": "2026-12-15",
+      "days_listed": 4,
       "cc_source_domain_count": null,
       "cc_backlink_history": null,
       "verdict": "Caution",
@@ -291,8 +252,8 @@
       "rdap_expiration": null,
       "availability_verified_at": "2026-12-06T10:09:54Z",
       "first_seen_date": "2026-12-06",
-      "last_validated_date": "2026-12-14",
-      "days_listed": 8,
+      "last_validated_date": "2026-12-15",
+      "days_listed": 9,
       "cc_source_domain_count": null,
       "cc_backlink_history": [
         {
@@ -355,8 +316,8 @@
       "rdap_expiration": null,
       "availability_verified_at": "2026-12-02T10:04:40Z",
       "first_seen_date": "2026-12-02",
-      "last_validated_date": "2026-12-14",
-      "days_listed": 12,
+      "last_validated_date": "2026-12-15",
+      "days_listed": 13,
       "cc_source_domain_count": null,
       "cc_backlink_history": null,
       "verdict": "Caution",
@@ -365,6 +326,45 @@
       "snapshot_category": "empty",
       "snapshot_classifier_version": "v3",
       "phase2_reason": "real words clear insurance service"
+    },
+    {
+      "name": "oneloveeducation.org",
+      "tld": "org",
+      "dropped_date": "2026-12-14",
+      "wayback_snapshots": 1240,
+      "wayback_last_snapshot": "2026-02-19",
+      "open_page_rank": 0.0,
+      "cert_history": true,
+      "previous_registrar": null,
+      "score": 55,
+      "registrars": [
+        {
+          "name": "Namecheap",
+          "url": "https://namecheap.pxf.io/WO655J?u=https%3A%2F%2Fwww.namecheap.com%2Fdomains%2Fregistration%2Fresults%2F%3Fdomain%3Doneloveeducation.org"
+        },
+        {
+          "name": "NameSilo",
+          "url": "https://www.namesilo.com/domain/search-domains?query=oneloveeducation.org&rid=36a0644du"
+        },
+        {
+          "name": "Dynadot",
+          "url": "https://www.dynadot.com/domain/search?domain=oneloveeducation.org&rscreg=domainsifter"
+        }
+      ],
+      "rdap_status": [],
+      "rdap_expiration": null,
+      "availability_verified_at": "2026-12-14T10:12:30Z",
+      "first_seen_date": "2026-12-14",
+      "last_validated_date": "2026-12-15",
+      "days_listed": 1,
+      "cc_source_domain_count": null,
+      "cc_backlink_history": null,
+      "verdict": "Caution",
+      "wayback_unknown": null,
+      "wayback_unknown_attempts": null,
+      "snapshot_category": "legitimate",
+      "snapshot_classifier_version": "v3",
+      "phase2_reason": "education nonprofit, inclusive brand"
     },
     {
       "name": "shorelinemovers.net",
@@ -394,8 +394,8 @@
       "rdap_expiration": null,
       "availability_verified_at": "2026-12-13T11:45:04Z",
       "first_seen_date": "2026-12-13",
-      "last_validated_date": "2026-12-14",
-      "days_listed": 1,
+      "last_validated_date": "2026-12-15",
+      "days_listed": 2,
       "cc_source_domain_count": null,
       "cc_backlink_history": [
         {
@@ -458,8 +458,8 @@
       "rdap_expiration": null,
       "availability_verified_at": "2026-12-10T10:06:16Z",
       "first_seen_date": "2026-12-10",
-      "last_validated_date": "2026-12-14",
-      "days_listed": 4,
+      "last_validated_date": "2026-12-15",
+      "days_listed": 5,
       "cc_source_domain_count": null,
       "cc_backlink_history": null,
       "verdict": "Caution",
@@ -497,8 +497,8 @@
       "rdap_expiration": null,
       "availability_verified_at": "2026-12-10T10:30:28Z",
       "first_seen_date": "2026-12-10",
-      "last_validated_date": "2026-12-14",
-      "days_listed": 4,
+      "last_validated_date": "2026-12-15",
+      "days_listed": 5,
       "cc_source_domain_count": null,
       "cc_backlink_history": [
         {
@@ -561,8 +561,8 @@
       "rdap_expiration": null,
       "availability_verified_at": "2026-12-14T10:05:28Z",
       "first_seen_date": "2026-12-14",
-      "last_validated_date": "2026-12-14",
-      "days_listed": 0,
+      "last_validated_date": "2026-12-15",
+      "days_listed": 1,
       "cc_source_domain_count": null,
       "cc_backlink_history": null,
       "verdict": "Caution",
@@ -600,8 +600,8 @@
       "rdap_expiration": null,
       "availability_verified_at": "2026-12-06T10:06:42Z",
       "first_seen_date": "2026-12-06",
-      "last_validated_date": "2026-12-14",
-      "days_listed": 8,
+      "last_validated_date": "2026-12-15",
+      "days_listed": 9,
       "cc_source_domain_count": null,
       "cc_backlink_history": null,
       "verdict": "Caution",
@@ -639,8 +639,8 @@
       "rdap_expiration": null,
       "availability_verified_at": "2026-12-03T10:02:09Z",
       "first_seen_date": "2026-12-03",
-      "last_validated_date": "2026-12-14",
-      "days_listed": 11,
+      "last_validated_date": "2026-12-15",
+      "days_listed": 12,
       "cc_source_domain_count": null,
       "cc_backlink_history": [
         {
@@ -703,8 +703,8 @@
       "rdap_expiration": null,
       "availability_verified_at": "2026-12-02T10:04:32Z",
       "first_seen_date": "2026-12-02",
-      "last_validated_date": "2026-12-14",
-      "days_listed": 12,
+      "last_validated_date": "2026-12-15",
+      "days_listed": 13,
       "cc_source_domain_count": null,
       "cc_backlink_history": null,
       "verdict": "Caution",
@@ -715,35 +715,35 @@
       "phase2_reason": "clear product, authentic"
     },
     {
-      "name": "linkworldsolutions.com",
-      "tld": "com",
-      "dropped_date": "2026-11-27",
-      "wayback_snapshots": 1738,
-      "wayback_last_snapshot": "2025-03-16",
+      "name": "classiccarpetcleaning.net",
+      "tld": "net",
+      "dropped_date": "2026-12-14",
+      "wayback_snapshots": 888,
+      "wayback_last_snapshot": "2026-01-10",
       "open_page_rank": 0.0,
       "cert_history": true,
       "previous_registrar": null,
-      "score": 54,
+      "score": 53,
       "registrars": [
         {
           "name": "Namecheap",
-          "url": "https://namecheap.pxf.io/WO655J?u=https%3A%2F%2Fwww.namecheap.com%2Fdomains%2Fregistration%2Fresults%2F%3Fdomain%3Dlinkworldsolutions.com"
+          "url": "https://namecheap.pxf.io/WO655J?u=https%3A%2F%2Fwww.namecheap.com%2Fdomains%2Fregistration%2Fresults%2F%3Fdomain%3Dclassiccarpetcleaning.net"
         },
         {
           "name": "NameSilo",
-          "url": "https://www.namesilo.com/domain/search-domains?query=linkworldsolutions.com&rid=36a0644du"
+          "url": "https://www.namesilo.com/domain/search-domains?query=classiccarpetcleaning.net&rid=36a0644du"
         },
         {
           "name": "Dynadot",
-          "url": "https://www.dynadot.com/domain/search?domain=linkworldsolutions.com&rscreg=domainsifter"
+          "url": "https://www.dynadot.com/domain/search?domain=classiccarpetcleaning.net&rscreg=domainsifter"
         }
       ],
       "rdap_status": [],
       "rdap_expiration": null,
-      "availability_verified_at": "2026-11-30T09:56:00Z",
-      "first_seen_date": "2026-11-30",
-      "last_validated_date": "2026-12-14",
-      "days_listed": 14,
+      "availability_verified_at": "2026-12-15T10:00:22Z",
+      "first_seen_date": "2026-12-15",
+      "last_validated_date": "2026-12-15",
+      "days_listed": 0,
       "cc_source_domain_count": null,
       "cc_backlink_history": [
         {
@@ -760,7 +760,7 @@
         },
         {
           "release": "cc-main-2026-jun-jul-aug",
-          "source_domain_count": 1
+          "source_domain_count": null
         },
         {
           "release": "cc-main-2026-may-jun-jul",
@@ -774,73 +774,48 @@
       "verdict": "Caution",
       "wayback_unknown": null,
       "wayback_unknown_attempts": null,
-      "snapshot_category": "empty",
+      "snapshot_category": "legitimate",
       "snapshot_classifier_version": "v3",
-      "phase2_reason": "tech service compound, clear"
+      "phase2_reason": "quality descriptor cleaning service clear"
     },
     {
-      "name": "littlemoonandarrow.com",
-      "tld": "com",
-      "dropped_date": "2026-11-28",
-      "wayback_snapshots": 802,
-      "wayback_last_snapshot": "2026-04-22",
-      "open_page_rank": 0.25,
+      "name": "colonialhouseofflowers.net",
+      "tld": "net",
+      "dropped_date": "2026-12-15",
+      "wayback_snapshots": 1194,
+      "wayback_last_snapshot": "2025-09-15",
+      "open_page_rank": 0.0,
       "cert_history": true,
       "previous_registrar": null,
-      "score": 54,
+      "score": 53,
       "registrars": [
         {
           "name": "Namecheap",
-          "url": "https://namecheap.pxf.io/WO655J?u=https%3A%2F%2Fwww.namecheap.com%2Fdomains%2Fregistration%2Fresults%2F%3Fdomain%3Dlittlemoonandarrow.com"
+          "url": "https://namecheap.pxf.io/WO655J?u=https%3A%2F%2Fwww.namecheap.com%2Fdomains%2Fregistration%2Fresults%2F%3Fdomain%3Dcolonialhouseofflowers.net"
         },
         {
           "name": "NameSilo",
-          "url": "https://www.namesilo.com/domain/search-domains?query=littlemoonandarrow.com&rid=36a0644du"
+          "url": "https://www.namesilo.com/domain/search-domains?query=colonialhouseofflowers.net&rid=36a0644du"
         },
         {
           "name": "Dynadot",
-          "url": "https://www.dynadot.com/domain/search?domain=littlemoonandarrow.com&rscreg=domainsifter"
+          "url": "https://www.dynadot.com/domain/search?domain=colonialhouseofflowers.net&rscreg=domainsifter"
         }
       ],
       "rdap_status": [],
       "rdap_expiration": null,
-      "availability_verified_at": "2026-11-30T09:56:58Z",
-      "first_seen_date": "2026-11-30",
-      "last_validated_date": "2026-12-14",
-      "days_listed": 14,
+      "availability_verified_at": "2026-12-15T10:21:10Z",
+      "first_seen_date": "2026-12-15",
+      "last_validated_date": "2026-12-15",
+      "days_listed": 0,
       "cc_source_domain_count": null,
-      "cc_backlink_history": [
-        {
-          "release": "cc-main-2026-sep-oct-nov",
-          "source_domain_count": null
-        },
-        {
-          "release": "cc-main-2026-aug-sep-oct",
-          "source_domain_count": 1
-        },
-        {
-          "release": "cc-main-2026-jul-aug-sep",
-          "source_domain_count": 1
-        },
-        {
-          "release": "cc-main-2026-jun-jul-aug",
-          "source_domain_count": 1
-        },
-        {
-          "release": "cc-main-2026-may-jun-jul",
-          "source_domain_count": 1
-        },
-        {
-          "release": "cc-main-2026-apr-may-jun",
-          "source_domain_count": 2
-        }
-      ],
+      "cc_backlink_history": null,
       "verdict": "Caution",
       "wayback_unknown": null,
       "wayback_unknown_attempts": null,
-      "snapshot_category": "empty",
+      "snapshot_category": "parked",
       "snapshot_classifier_version": "v3",
-      "phase2_reason": "poetic brand, creative niche"
+      "phase2_reason": "place plus product, recognizable"
     },
     {
       "name": "americancustomsigns.com",
@@ -870,8 +845,8 @@
       "rdap_expiration": null,
       "availability_verified_at": "2026-12-12T10:16:11Z",
       "first_seen_date": "2026-12-12",
-      "last_validated_date": "2026-12-14",
-      "days_listed": 2,
+      "last_validated_date": "2026-12-15",
+      "days_listed": 3,
       "cc_source_domain_count": null,
       "cc_backlink_history": null,
       "verdict": "Caution",
@@ -909,8 +884,8 @@
       "rdap_expiration": null,
       "availability_verified_at": "2026-12-10T10:02:45Z",
       "first_seen_date": "2026-12-10",
-      "last_validated_date": "2026-12-14",
-      "days_listed": 4,
+      "last_validated_date": "2026-12-15",
+      "days_listed": 5,
       "cc_source_domain_count": null,
       "cc_backlink_history": [
         {
@@ -973,8 +948,8 @@
       "rdap_expiration": null,
       "availability_verified_at": "2026-12-06T10:09:29Z",
       "first_seen_date": "2026-12-06",
-      "last_validated_date": "2026-12-14",
-      "days_listed": 8,
+      "last_validated_date": "2026-12-15",
+      "days_listed": 9,
       "cc_source_domain_count": null,
       "cc_backlink_history": null,
       "verdict": "Caution",
@@ -1012,8 +987,8 @@
       "rdap_expiration": null,
       "availability_verified_at": "2026-12-03T10:04:55Z",
       "first_seen_date": "2026-12-03",
-      "last_validated_date": "2026-12-14",
-      "days_listed": 11,
+      "last_validated_date": "2026-12-15",
+      "days_listed": 12,
       "cc_source_domain_count": null,
       "cc_backlink_history": null,
       "verdict": "Caution",
@@ -1051,8 +1026,8 @@
       "rdap_expiration": null,
       "availability_verified_at": "2026-12-02T10:04:24Z",
       "first_seen_date": "2026-12-02",
-      "last_validated_date": "2026-12-14",
-      "days_listed": 12,
+      "last_validated_date": "2026-12-15",
+      "days_listed": 13,
       "cc_source_domain_count": null,
       "cc_backlink_history": [
         {
@@ -1115,8 +1090,8 @@
       "rdap_expiration": null,
       "availability_verified_at": "2026-12-02T10:04:49Z",
       "first_seen_date": "2026-12-02",
-      "last_validated_date": "2026-12-14",
-      "days_listed": 12,
+      "last_validated_date": "2026-12-15",
+      "days_listed": 13,
       "cc_source_domain_count": null,
       "cc_backlink_history": null,
       "verdict": "Caution",
@@ -1154,8 +1129,8 @@
       "rdap_expiration": null,
       "availability_verified_at": "2026-12-08T10:04:40Z",
       "first_seen_date": "2026-12-08",
-      "last_validated_date": "2026-12-14",
-      "days_listed": 6,
+      "last_validated_date": "2026-12-15",
+      "days_listed": 7,
       "cc_source_domain_count": null,
       "cc_backlink_history": null,
       "verdict": "Caution",
@@ -1193,8 +1168,8 @@
       "rdap_expiration": null,
       "availability_verified_at": "2026-12-06T10:07:39Z",
       "first_seen_date": "2026-12-06",
-      "last_validated_date": "2026-12-14",
-      "days_listed": 8,
+      "last_validated_date": "2026-12-15",
+      "days_listed": 9,
       "cc_source_domain_count": 25,
       "cc_backlink_history": [
         {
@@ -1257,8 +1232,8 @@
       "rdap_expiration": null,
       "availability_verified_at": "2026-12-14T12:02:13Z",
       "first_seen_date": "2026-12-14",
-      "last_validated_date": "2026-12-14",
-      "days_listed": 0,
+      "last_validated_date": "2026-12-15",
+      "days_listed": 1,
       "cc_source_domain_count": null,
       "cc_backlink_history": [
         {
@@ -1321,8 +1296,8 @@
       "rdap_expiration": null,
       "availability_verified_at": "2026-12-12T10:14:19Z",
       "first_seen_date": "2026-12-12",
-      "last_validated_date": "2026-12-14",
-      "days_listed": 2,
+      "last_validated_date": "2026-12-15",
+      "days_listed": 3,
       "cc_source_domain_count": 13,
       "cc_backlink_history": [
         {
@@ -1385,8 +1360,8 @@
       "rdap_expiration": null,
       "availability_verified_at": "2026-12-10T10:03:43Z",
       "first_seen_date": "2026-12-10",
-      "last_validated_date": "2026-12-14",
-      "days_listed": 4,
+      "last_validated_date": "2026-12-15",
+      "days_listed": 5,
       "cc_source_domain_count": null,
       "cc_backlink_history": null,
       "verdict": "Caution",
@@ -1424,8 +1399,8 @@
       "rdap_expiration": null,
       "availability_verified_at": "2026-12-09T10:02:17Z",
       "first_seen_date": "2026-12-09",
-      "last_validated_date": "2026-12-14",
-      "days_listed": 5,
+      "last_validated_date": "2026-12-15",
+      "days_listed": 6,
       "cc_source_domain_count": null,
       "cc_backlink_history": null,
       "verdict": "Caution",
@@ -1463,8 +1438,8 @@
       "rdap_expiration": null,
       "availability_verified_at": "2026-12-07T10:21:31Z",
       "first_seen_date": "2026-12-07",
-      "last_validated_date": "2026-12-14",
-      "days_listed": 7,
+      "last_validated_date": "2026-12-15",
+      "days_listed": 8,
       "cc_source_domain_count": null,
       "cc_backlink_history": [
         {
@@ -1527,8 +1502,8 @@
       "rdap_expiration": null,
       "availability_verified_at": "2026-12-07T10:01:09Z",
       "first_seen_date": "2026-12-07",
-      "last_validated_date": "2026-12-14",
-      "days_listed": 7,
+      "last_validated_date": "2026-12-15",
+      "days_listed": 8,
       "cc_source_domain_count": null,
       "cc_backlink_history": null,
       "verdict": "Caution",
@@ -1566,8 +1541,8 @@
       "rdap_expiration": null,
       "availability_verified_at": "2026-12-01T09:59:56Z",
       "first_seen_date": "2026-12-01",
-      "last_validated_date": "2026-12-14",
-      "days_listed": 13,
+      "last_validated_date": "2026-12-15",
+      "days_listed": 14,
       "cc_source_domain_count": null,
       "cc_backlink_history": [
         {
@@ -1630,8 +1605,8 @@
       "rdap_expiration": null,
       "availability_verified_at": "2026-12-12T10:41:21Z",
       "first_seen_date": "2026-12-12",
-      "last_validated_date": "2026-12-14",
-      "days_listed": 2,
+      "last_validated_date": "2026-12-15",
+      "days_listed": 3,
       "cc_source_domain_count": null,
       "cc_backlink_history": [
         {
@@ -1694,8 +1669,8 @@
       "rdap_expiration": null,
       "availability_verified_at": "2026-12-06T10:07:07Z",
       "first_seen_date": "2026-12-06",
-      "last_validated_date": "2026-12-14",
-      "days_listed": 8,
+      "last_validated_date": "2026-12-15",
+      "days_listed": 9,
       "cc_source_domain_count": null,
       "cc_backlink_history": null,
       "verdict": "Caution",
@@ -1733,8 +1708,8 @@
       "rdap_expiration": null,
       "availability_verified_at": "2026-12-06T10:08:30Z",
       "first_seen_date": "2026-12-06",
-      "last_validated_date": "2026-12-14",
-      "days_listed": 8,
+      "last_validated_date": "2026-12-15",
+      "days_listed": 9,
       "cc_source_domain_count": null,
       "cc_backlink_history": null,
       "verdict": "Caution",
@@ -1772,8 +1747,8 @@
       "rdap_expiration": null,
       "availability_verified_at": "2026-12-03T10:03:11Z",
       "first_seen_date": "2026-12-03",
-      "last_validated_date": "2026-12-14",
-      "days_listed": 11,
+      "last_validated_date": "2026-12-15",
+      "days_listed": 12,
       "cc_source_domain_count": null,
       "cc_backlink_history": null,
       "verdict": "Caution",
@@ -1784,11 +1759,11 @@
       "phase2_reason": "clear semantic intent, memorable"
     },
     {
-      "name": "membersearch.org",
-      "tld": "org",
-      "dropped_date": "2026-12-14",
-      "wayback_snapshots": 162,
-      "wayback_last_snapshot": "2022-02-09",
+      "name": "starlitedinerandlounge.com",
+      "tld": "com",
+      "dropped_date": "2026-12-15",
+      "wayback_snapshots": 426,
+      "wayback_last_snapshot": "2026-07-20",
       "open_page_rank": 0.0,
       "cert_history": true,
       "previous_registrar": null,
@@ -1796,31 +1771,56 @@
       "registrars": [
         {
           "name": "Namecheap",
-          "url": "https://namecheap.pxf.io/WO655J?u=https%3A%2F%2Fwww.namecheap.com%2Fdomains%2Fregistration%2Fresults%2F%3Fdomain%3Dmembersearch.org"
+          "url": "https://namecheap.pxf.io/WO655J?u=https%3A%2F%2Fwww.namecheap.com%2Fdomains%2Fregistration%2Fresults%2F%3Fdomain%3Dstarlitedinerandlounge.com"
         },
         {
           "name": "NameSilo",
-          "url": "https://www.namesilo.com/domain/search-domains?query=membersearch.org&rid=36a0644du"
+          "url": "https://www.namesilo.com/domain/search-domains?query=starlitedinerandlounge.com&rid=36a0644du"
         },
         {
           "name": "Dynadot",
-          "url": "https://www.dynadot.com/domain/search?domain=membersearch.org&rscreg=domainsifter"
+          "url": "https://www.dynadot.com/domain/search?domain=starlitedinerandlounge.com&rscreg=domainsifter"
         }
       ],
       "rdap_status": [],
       "rdap_expiration": null,
-      "availability_verified_at": "2026-12-14T10:13:54Z",
-      "first_seen_date": "2026-12-14",
-      "last_validated_date": "2026-12-14",
+      "availability_verified_at": "2026-12-15T10:56:57Z",
+      "first_seen_date": "2026-12-15",
+      "last_validated_date": "2026-12-15",
       "days_listed": 0,
       "cc_source_domain_count": null,
-      "cc_backlink_history": null,
+      "cc_backlink_history": [
+        {
+          "release": "cc-main-2026-sep-oct-nov",
+          "source_domain_count": null
+        },
+        {
+          "release": "cc-main-2026-aug-sep-oct",
+          "source_domain_count": null
+        },
+        {
+          "release": "cc-main-2026-jul-aug-sep",
+          "source_domain_count": 0
+        },
+        {
+          "release": "cc-main-2026-jun-jul-aug",
+          "source_domain_count": 0
+        },
+        {
+          "release": "cc-main-2026-may-jun-jul",
+          "source_domain_count": 0
+        },
+        {
+          "release": "cc-main-2026-apr-may-jun",
+          "source_domain_count": 0
+        }
+      ],
       "verdict": "Caution",
       "wayback_unknown": null,
       "wayback_unknown_attempts": null,
-      "snapshot_category": "empty",
+      "snapshot_category": "parked",
       "snapshot_classifier_version": "v3",
-      "phase2_reason": "clear recruitment meaning"
+      "phase2_reason": "clear restaurant venue memorable elegant"
     },
     {
       "name": "omegacollisioncenter.com",
@@ -1850,8 +1850,8 @@
       "rdap_expiration": null,
       "availability_verified_at": "2026-12-12T11:32:37Z",
       "first_seen_date": "2026-12-12",
-      "last_validated_date": "2026-12-14",
-      "days_listed": 2,
+      "last_validated_date": "2026-12-15",
+      "days_listed": 3,
       "cc_source_domain_count": null,
       "cc_backlink_history": null,
       "verdict": "Caution",
@@ -1889,8 +1889,8 @@
       "rdap_expiration": null,
       "availability_verified_at": "2026-12-06T10:07:36Z",
       "first_seen_date": "2026-12-06",
-      "last_validated_date": "2026-12-14",
-      "days_listed": 8,
+      "last_validated_date": "2026-12-15",
+      "days_listed": 9,
       "cc_source_domain_count": null,
       "cc_backlink_history": null,
       "verdict": "Caution",
@@ -1928,8 +1928,8 @@
       "rdap_expiration": null,
       "availability_verified_at": "2026-12-03T10:05:33Z",
       "first_seen_date": "2026-12-03",
-      "last_validated_date": "2026-12-14",
-      "days_listed": 11,
+      "last_validated_date": "2026-12-15",
+      "days_listed": 12,
       "cc_source_domain_count": null,
       "cc_backlink_history": null,
       "verdict": "Caution",
@@ -1938,6 +1938,123 @@
       "snapshot_category": "parked",
       "snapshot_classifier_version": "v3",
       "phase2_reason": "geographic plus activity clear"
+    },
+    {
+      "name": "membersearch.org",
+      "tld": "org",
+      "dropped_date": "2026-12-14",
+      "wayback_snapshots": 162,
+      "wayback_last_snapshot": "2022-02-09",
+      "open_page_rank": 0.0,
+      "cert_history": true,
+      "previous_registrar": null,
+      "score": 49,
+      "registrars": [
+        {
+          "name": "Namecheap",
+          "url": "https://namecheap.pxf.io/WO655J?u=https%3A%2F%2Fwww.namecheap.com%2Fdomains%2Fregistration%2Fresults%2F%3Fdomain%3Dmembersearch.org"
+        },
+        {
+          "name": "NameSilo",
+          "url": "https://www.namesilo.com/domain/search-domains?query=membersearch.org&rid=36a0644du"
+        },
+        {
+          "name": "Dynadot",
+          "url": "https://www.dynadot.com/domain/search?domain=membersearch.org&rscreg=domainsifter"
+        }
+      ],
+      "rdap_status": [],
+      "rdap_expiration": null,
+      "availability_verified_at": "2026-12-14T10:13:54Z",
+      "first_seen_date": "2026-12-14",
+      "last_validated_date": "2026-12-15",
+      "days_listed": 1,
+      "cc_source_domain_count": null,
+      "cc_backlink_history": null,
+      "verdict": "Caution",
+      "wayback_unknown": null,
+      "wayback_unknown_attempts": null,
+      "snapshot_category": "empty",
+      "snapshot_classifier_version": "v3",
+      "phase2_reason": "clear recruitment meaning"
+    },
+    {
+      "name": "discountautoglassandglazing.com",
+      "tld": "com",
+      "dropped_date": "2026-12-15",
+      "wayback_snapshots": 468,
+      "wayback_last_snapshot": "2025-04-25",
+      "open_page_rank": 0.0,
+      "cert_history": true,
+      "previous_registrar": null,
+      "score": 48,
+      "registrars": [
+        {
+          "name": "Namecheap",
+          "url": "https://namecheap.pxf.io/WO655J?u=https%3A%2F%2Fwww.namecheap.com%2Fdomains%2Fregistration%2Fresults%2F%3Fdomain%3Ddiscountautoglassandglazing.com"
+        },
+        {
+          "name": "NameSilo",
+          "url": "https://www.namesilo.com/domain/search-domains?query=discountautoglassandglazing.com&rid=36a0644du"
+        },
+        {
+          "name": "Dynadot",
+          "url": "https://www.dynadot.com/domain/search?domain=discountautoglassandglazing.com&rscreg=domainsifter"
+        }
+      ],
+      "rdap_status": [],
+      "rdap_expiration": null,
+      "availability_verified_at": "2026-12-15T10:24:20Z",
+      "first_seen_date": "2026-12-15",
+      "last_validated_date": "2026-12-15",
+      "days_listed": 0,
+      "cc_source_domain_count": null,
+      "cc_backlink_history": null,
+      "verdict": "Caution",
+      "wayback_unknown": null,
+      "wayback_unknown_attempts": null,
+      "snapshot_category": "parked",
+      "snapshot_classifier_version": "v3",
+      "phase2_reason": "discount auto service clear"
+    },
+    {
+      "name": "justguttercleaning.com",
+      "tld": "com",
+      "dropped_date": "2026-12-15",
+      "wayback_snapshots": 218,
+      "wayback_last_snapshot": "2025-07-12",
+      "open_page_rank": 0.0,
+      "cert_history": true,
+      "previous_registrar": null,
+      "score": 48,
+      "registrars": [
+        {
+          "name": "Namecheap",
+          "url": "https://namecheap.pxf.io/WO655J?u=https%3A%2F%2Fwww.namecheap.com%2Fdomains%2Fregistration%2Fresults%2F%3Fdomain%3Djustguttercleaning.com"
+        },
+        {
+          "name": "NameSilo",
+          "url": "https://www.namesilo.com/domain/search-domains?query=justguttercleaning.com&rid=36a0644du"
+        },
+        {
+          "name": "Dynadot",
+          "url": "https://www.dynadot.com/domain/search?domain=justguttercleaning.com&rscreg=domainsifter"
+        }
+      ],
+      "rdap_status": [],
+      "rdap_expiration": null,
+      "availability_verified_at": "2026-12-15T10:08:04Z",
+      "first_seen_date": "2026-12-15",
+      "last_validated_date": "2026-12-15",
+      "days_listed": 0,
+      "cc_source_domain_count": null,
+      "cc_backlink_history": null,
+      "verdict": "Caution",
+      "wayback_unknown": null,
+      "wayback_unknown_attempts": null,
+      "snapshot_category": "legitimate",
+      "snapshot_classifier_version": "v3",
+      "phase2_reason": "real words, service ultra-clear"
     },
     {
       "name": "sunnycleanersohio.com",
@@ -1967,8 +2084,8 @@
       "rdap_expiration": null,
       "availability_verified_at": "2026-12-13T10:03:51Z",
       "first_seen_date": "2026-12-13",
-      "last_validated_date": "2026-12-14",
-      "days_listed": 1,
+      "last_validated_date": "2026-12-15",
+      "days_listed": 2,
       "cc_source_domain_count": null,
       "cc_backlink_history": null,
       "verdict": "Caution",
@@ -2006,8 +2123,8 @@
       "rdap_expiration": null,
       "availability_verified_at": "2026-12-12T11:37:05Z",
       "first_seen_date": "2026-12-12",
-      "last_validated_date": "2026-12-14",
-      "days_listed": 2,
+      "last_validated_date": "2026-12-15",
+      "days_listed": 3,
       "cc_source_domain_count": null,
       "cc_backlink_history": null,
       "verdict": "Caution",
@@ -2045,8 +2162,8 @@
       "rdap_expiration": null,
       "availability_verified_at": "2026-12-09T10:03:02Z",
       "first_seen_date": "2026-12-09",
-      "last_validated_date": "2026-12-14",
-      "days_listed": 5,
+      "last_validated_date": "2026-12-15",
+      "days_listed": 6,
       "cc_source_domain_count": null,
       "cc_backlink_history": null,
       "verdict": "Caution",
@@ -2084,8 +2201,8 @@
       "rdap_expiration": null,
       "availability_verified_at": "2026-12-06T10:07:28Z",
       "first_seen_date": "2026-12-06",
-      "last_validated_date": "2026-12-14",
-      "days_listed": 8,
+      "last_validated_date": "2026-12-15",
+      "days_listed": 9,
       "cc_source_domain_count": 3,
       "cc_backlink_history": [
         {
@@ -2148,8 +2265,8 @@
       "rdap_expiration": null,
       "availability_verified_at": "2026-12-04T09:58:05Z",
       "first_seen_date": "2026-12-04",
-      "last_validated_date": "2026-12-14",
-      "days_listed": 10,
+      "last_validated_date": "2026-12-15",
+      "days_listed": 11,
       "cc_source_domain_count": 6,
       "cc_backlink_history": [
         {
@@ -2185,70 +2302,6 @@
       "phase2_reason": "genealogy coaching niche"
     },
     {
-      "name": "papertrailrecords.com",
-      "tld": "com",
-      "dropped_date": "2026-11-27",
-      "wayback_snapshots": 795,
-      "wayback_last_snapshot": "2026-02-21",
-      "open_page_rank": 0.63,
-      "cert_history": true,
-      "previous_registrar": null,
-      "score": 48,
-      "registrars": [
-        {
-          "name": "Namecheap",
-          "url": "https://namecheap.pxf.io/WO655J?u=https%3A%2F%2Fwww.namecheap.com%2Fdomains%2Fregistration%2Fresults%2F%3Fdomain%3Dpapertrailrecords.com"
-        },
-        {
-          "name": "NameSilo",
-          "url": "https://www.namesilo.com/domain/search-domains?query=papertrailrecords.com&rid=36a0644du"
-        },
-        {
-          "name": "Dynadot",
-          "url": "https://www.dynadot.com/domain/search?domain=papertrailrecords.com&rscreg=domainsifter"
-        }
-      ],
-      "rdap_status": [],
-      "rdap_expiration": null,
-      "availability_verified_at": "2026-11-30T09:56:15Z",
-      "first_seen_date": "2026-11-30",
-      "last_validated_date": "2026-12-14",
-      "days_listed": 14,
-      "cc_source_domain_count": 6,
-      "cc_backlink_history": [
-        {
-          "release": "cc-main-2026-sep-oct-nov",
-          "source_domain_count": 6
-        },
-        {
-          "release": "cc-main-2026-aug-sep-oct",
-          "source_domain_count": 9
-        },
-        {
-          "release": "cc-main-2026-jul-aug-sep",
-          "source_domain_count": 8
-        },
-        {
-          "release": "cc-main-2026-jun-jul-aug",
-          "source_domain_count": 9
-        },
-        {
-          "release": "cc-main-2026-may-jun-jul",
-          "source_domain_count": 4
-        },
-        {
-          "release": "cc-main-2026-apr-may-jun",
-          "source_domain_count": 9
-        }
-      ],
-      "verdict": "Caution",
-      "wayback_unknown": null,
-      "wayback_unknown_attempts": null,
-      "snapshot_category": "empty",
-      "snapshot_classifier_version": "v3",
-      "phase2_reason": "recognizable phrase, clean"
-    },
-    {
       "name": "innovationexchange.net",
       "tld": "net",
       "dropped_date": "2026-12-13",
@@ -2276,8 +2329,8 @@
       "rdap_expiration": null,
       "availability_verified_at": "2026-12-13T10:09:25Z",
       "first_seen_date": "2026-12-13",
-      "last_validated_date": "2026-12-14",
-      "days_listed": 1,
+      "last_validated_date": "2026-12-15",
+      "days_listed": 2,
       "cc_source_domain_count": 7,
       "cc_backlink_history": [
         {
@@ -2340,8 +2393,8 @@
       "rdap_expiration": null,
       "availability_verified_at": "2026-12-02T10:03:51Z",
       "first_seen_date": "2026-12-02",
-      "last_validated_date": "2026-12-14",
-      "days_listed": 12,
+      "last_validated_date": "2026-12-15",
+      "days_listed": 13,
       "cc_source_domain_count": 4,
       "cc_backlink_history": [
         {
@@ -2377,45 +2430,6 @@
       "phase2_reason": "clear words travel service"
     },
     {
-      "name": "amandascleaningservice.net",
-      "tld": "net",
-      "dropped_date": "2026-11-28",
-      "wayback_snapshots": 365,
-      "wayback_last_snapshot": "2019-09-19",
-      "open_page_rank": 0.0,
-      "cert_history": true,
-      "previous_registrar": null,
-      "score": 48,
-      "registrars": [
-        {
-          "name": "Namecheap",
-          "url": "https://namecheap.pxf.io/WO655J?u=https%3A%2F%2Fwww.namecheap.com%2Fdomains%2Fregistration%2Fresults%2F%3Fdomain%3Damandascleaningservice.net"
-        },
-        {
-          "name": "NameSilo",
-          "url": "https://www.namesilo.com/domain/search-domains?query=amandascleaningservice.net&rid=36a0644du"
-        },
-        {
-          "name": "Dynadot",
-          "url": "https://www.dynadot.com/domain/search?domain=amandascleaningservice.net&rscreg=domainsifter"
-        }
-      ],
-      "rdap_status": [],
-      "rdap_expiration": null,
-      "availability_verified_at": "2026-11-30T09:56:22Z",
-      "first_seen_date": "2026-11-30",
-      "last_validated_date": "2026-12-14",
-      "days_listed": 14,
-      "cc_source_domain_count": null,
-      "cc_backlink_history": null,
-      "verdict": "Caution",
-      "wayback_unknown": null,
-      "wayback_unknown_attempts": null,
-      "snapshot_category": "legitimate",
-      "snapshot_classifier_version": "v3",
-      "phase2_reason": "proper name, service type clear"
-    },
-    {
       "name": "swiftbuildingsupplies.com",
       "tld": "com",
       "dropped_date": "2026-12-14",
@@ -2443,8 +2457,8 @@
       "rdap_expiration": null,
       "availability_verified_at": "2026-12-14T11:29:07Z",
       "first_seen_date": "2026-12-14",
-      "last_validated_date": "2026-12-14",
-      "days_listed": 0,
+      "last_validated_date": "2026-12-15",
+      "days_listed": 1,
       "cc_source_domain_count": null,
       "cc_backlink_history": null,
       "verdict": "Caution",
@@ -2482,8 +2496,8 @@
       "rdap_expiration": null,
       "availability_verified_at": "2026-12-12T10:15:13Z",
       "first_seen_date": "2026-12-12",
-      "last_validated_date": "2026-12-14",
-      "days_listed": 2,
+      "last_validated_date": "2026-12-15",
+      "days_listed": 3,
       "cc_source_domain_count": 4,
       "cc_backlink_history": [
         {
@@ -2546,8 +2560,8 @@
       "rdap_expiration": null,
       "availability_verified_at": "2026-12-12T10:30:22Z",
       "first_seen_date": "2026-12-12",
-      "last_validated_date": "2026-12-14",
-      "days_listed": 2,
+      "last_validated_date": "2026-12-15",
+      "days_listed": 3,
       "cc_source_domain_count": null,
       "cc_backlink_history": null,
       "verdict": "Caution",
@@ -2585,8 +2599,8 @@
       "rdap_expiration": null,
       "availability_verified_at": "2026-12-12T09:58:48Z",
       "first_seen_date": "2026-12-12",
-      "last_validated_date": "2026-12-14",
-      "days_listed": 2,
+      "last_validated_date": "2026-12-15",
+      "days_listed": 3,
       "cc_source_domain_count": 6,
       "cc_backlink_history": [
         {
@@ -2649,8 +2663,8 @@
       "rdap_expiration": null,
       "availability_verified_at": "2026-12-10T10:03:01Z",
       "first_seen_date": "2026-12-10",
-      "last_validated_date": "2026-12-14",
-      "days_listed": 4,
+      "last_validated_date": "2026-12-15",
+      "days_listed": 5,
       "cc_source_domain_count": null,
       "cc_backlink_history": null,
       "verdict": "Caution",
@@ -2688,8 +2702,8 @@
       "rdap_expiration": null,
       "availability_verified_at": "2026-12-07T09:59:52Z",
       "first_seen_date": "2026-12-07",
-      "last_validated_date": "2026-12-14",
-      "days_listed": 7,
+      "last_validated_date": "2026-12-15",
+      "days_listed": 8,
       "cc_source_domain_count": null,
       "cc_backlink_history": [
         {
@@ -2752,8 +2766,8 @@
       "rdap_expiration": null,
       "availability_verified_at": "2026-12-03T10:05:20Z",
       "first_seen_date": "2026-12-03",
-      "last_validated_date": "2026-12-14",
-      "days_listed": 11,
+      "last_validated_date": "2026-12-15",
+      "days_listed": 12,
       "cc_source_domain_count": null,
       "cc_backlink_history": null,
       "verdict": "Caution",
@@ -2791,8 +2805,8 @@
       "rdap_expiration": null,
       "availability_verified_at": "2026-12-01T09:58:54Z",
       "first_seen_date": "2026-12-01",
-      "last_validated_date": "2026-12-14",
-      "days_listed": 13,
+      "last_validated_date": "2026-12-15",
+      "days_listed": 14,
       "cc_source_domain_count": null,
       "cc_backlink_history": null,
       "verdict": "Caution",
@@ -2803,43 +2817,68 @@
       "phase2_reason": "action verb plus clear service"
     },
     {
-      "name": "fantasylandlandscaping.com",
+      "name": "fairlistdirectory.com",
       "tld": "com",
-      "dropped_date": "2026-11-29",
-      "wayback_snapshots": 239,
-      "wayback_last_snapshot": "2025-07-19",
-      "open_page_rank": 0.0,
-      "cert_history": true,
+      "dropped_date": "2026-12-15",
+      "wayback_snapshots": 10843,
+      "wayback_last_snapshot": "2026-03-27",
+      "open_page_rank": 0.97,
+      "cert_history": null,
       "previous_registrar": null,
-      "score": 47,
+      "score": 46,
       "registrars": [
         {
           "name": "Namecheap",
-          "url": "https://namecheap.pxf.io/WO655J?u=https%3A%2F%2Fwww.namecheap.com%2Fdomains%2Fregistration%2Fresults%2F%3Fdomain%3Dfantasylandlandscaping.com"
+          "url": "https://namecheap.pxf.io/WO655J?u=https%3A%2F%2Fwww.namecheap.com%2Fdomains%2Fregistration%2Fresults%2F%3Fdomain%3Dfairlistdirectory.com"
         },
         {
           "name": "NameSilo",
-          "url": "https://www.namesilo.com/domain/search-domains?query=fantasylandlandscaping.com&rid=36a0644du"
+          "url": "https://www.namesilo.com/domain/search-domains?query=fairlistdirectory.com&rid=36a0644du"
         },
         {
           "name": "Dynadot",
-          "url": "https://www.dynadot.com/domain/search?domain=fantasylandlandscaping.com&rscreg=domainsifter"
+          "url": "https://www.dynadot.com/domain/search?domain=fairlistdirectory.com&rscreg=domainsifter"
         }
       ],
       "rdap_status": [],
       "rdap_expiration": null,
-      "availability_verified_at": "2026-11-30T09:58:55Z",
-      "first_seen_date": "2026-11-30",
-      "last_validated_date": "2026-12-14",
-      "days_listed": 14,
-      "cc_source_domain_count": null,
-      "cc_backlink_history": null,
+      "availability_verified_at": "2026-12-15T11:56:48Z",
+      "first_seen_date": "2026-12-15",
+      "last_validated_date": "2026-12-15",
+      "days_listed": 0,
+      "cc_source_domain_count": 34,
+      "cc_backlink_history": [
+        {
+          "release": "cc-main-2026-sep-oct-nov",
+          "source_domain_count": 34
+        },
+        {
+          "release": "cc-main-2026-aug-sep-oct",
+          "source_domain_count": 42
+        },
+        {
+          "release": "cc-main-2026-jul-aug-sep",
+          "source_domain_count": 45
+        },
+        {
+          "release": "cc-main-2026-jun-jul-aug",
+          "source_domain_count": 47
+        },
+        {
+          "release": "cc-main-2026-may-jun-jul",
+          "source_domain_count": 60
+        },
+        {
+          "release": "cc-main-2026-apr-may-jun",
+          "source_domain_count": 183
+        }
+      ],
       "verdict": "Caution",
       "wayback_unknown": null,
       "wayback_unknown_attempts": null,
-      "snapshot_category": "legitimate",
+      "snapshot_category": "parked",
       "snapshot_classifier_version": "v3",
-      "phase2_reason": "real words, landscaping brand clear"
+      "phase2_reason": "directory service, intent clear"
     },
     {
       "name": "wisewarriorbotanicals.com",
@@ -2869,8 +2908,8 @@
       "rdap_expiration": null,
       "availability_verified_at": "2026-12-14T12:02:35Z",
       "first_seen_date": "2026-12-14",
-      "last_validated_date": "2026-12-14",
-      "days_listed": 0,
+      "last_validated_date": "2026-12-15",
+      "days_listed": 1,
       "cc_source_domain_count": null,
       "cc_backlink_history": null,
       "verdict": "Caution",
@@ -2908,8 +2947,8 @@
       "rdap_expiration": null,
       "availability_verified_at": "2026-12-11T10:49:10Z",
       "first_seen_date": "2026-12-11",
-      "last_validated_date": "2026-12-14",
-      "days_listed": 3,
+      "last_validated_date": "2026-12-15",
+      "days_listed": 4,
       "cc_source_domain_count": null,
       "cc_backlink_history": null,
       "verdict": "Caution",
@@ -2947,8 +2986,8 @@
       "rdap_expiration": null,
       "availability_verified_at": "2026-12-06T10:09:51Z",
       "first_seen_date": "2026-12-06",
-      "last_validated_date": "2026-12-14",
-      "days_listed": 8,
+      "last_validated_date": "2026-12-15",
+      "days_listed": 9,
       "cc_source_domain_count": 6,
       "cc_backlink_history": [
         {
@@ -3011,8 +3050,8 @@
       "rdap_expiration": null,
       "availability_verified_at": "2026-12-05T09:48:14Z",
       "first_seen_date": "2026-12-05",
-      "last_validated_date": "2026-12-14",
-      "days_listed": 9,
+      "last_validated_date": "2026-12-15",
+      "days_listed": 10,
       "cc_source_domain_count": 4,
       "cc_backlink_history": [
         {
@@ -3075,8 +3114,8 @@
       "rdap_expiration": null,
       "availability_verified_at": "2026-12-06T10:06:38Z",
       "first_seen_date": "2026-12-06",
-      "last_validated_date": "2026-12-14",
-      "days_listed": 8,
+      "last_validated_date": "2026-12-15",
+      "days_listed": 9,
       "cc_source_domain_count": 3,
       "cc_backlink_history": [
         {
@@ -3139,8 +3178,8 @@
       "rdap_expiration": null,
       "availability_verified_at": "2026-12-10T10:24:50Z",
       "first_seen_date": "2026-12-10",
-      "last_validated_date": "2026-12-14",
-      "days_listed": 4,
+      "last_validated_date": "2026-12-15",
+      "days_listed": 5,
       "cc_source_domain_count": 5,
       "cc_backlink_history": [
         {
@@ -3203,8 +3242,8 @@
       "rdap_expiration": null,
       "availability_verified_at": "2026-12-12T10:04:58Z",
       "first_seen_date": "2026-12-12",
-      "last_validated_date": "2026-12-14",
-      "days_listed": 2,
+      "last_validated_date": "2026-12-15",
+      "days_listed": 3,
       "cc_source_domain_count": 3,
       "cc_backlink_history": [
         {
@@ -3267,8 +3306,8 @@
       "rdap_expiration": null,
       "availability_verified_at": "2026-12-11T10:13:12Z",
       "first_seen_date": "2026-12-11",
-      "last_validated_date": "2026-12-14",
-      "days_listed": 3,
+      "last_validated_date": "2026-12-15",
+      "days_listed": 4,
       "cc_source_domain_count": null,
       "cc_backlink_history": null,
       "verdict": "Caution",
@@ -3306,8 +3345,8 @@
       "rdap_expiration": null,
       "availability_verified_at": "2026-12-08T10:04:50Z",
       "first_seen_date": "2026-12-08",
-      "last_validated_date": "2026-12-14",
-      "days_listed": 6,
+      "last_validated_date": "2026-12-15",
+      "days_listed": 7,
       "cc_source_domain_count": null,
       "cc_backlink_history": null,
       "verdict": "Caution",
@@ -3345,8 +3384,8 @@
       "rdap_expiration": null,
       "availability_verified_at": "2026-12-07T10:00:12Z",
       "first_seen_date": "2026-12-07",
-      "last_validated_date": "2026-12-14",
-      "days_listed": 7,
+      "last_validated_date": "2026-12-15",
+      "days_listed": 8,
       "cc_source_domain_count": 5,
       "cc_backlink_history": [
         {
@@ -3409,8 +3448,8 @@
       "rdap_expiration": null,
       "availability_verified_at": "2026-12-06T10:08:37Z",
       "first_seen_date": "2026-12-06",
-      "last_validated_date": "2026-12-14",
-      "days_listed": 8,
+      "last_validated_date": "2026-12-15",
+      "days_listed": 9,
       "cc_source_domain_count": 3,
       "cc_backlink_history": [
         {
@@ -3473,8 +3512,8 @@
       "rdap_expiration": null,
       "availability_verified_at": "2026-12-06T10:09:48Z",
       "first_seen_date": "2026-12-06",
-      "last_validated_date": "2026-12-14",
-      "days_listed": 8,
+      "last_validated_date": "2026-12-15",
+      "days_listed": 9,
       "cc_source_domain_count": null,
       "cc_backlink_history": null,
       "verdict": "Caution",
@@ -3512,8 +3551,8 @@
       "rdap_expiration": null,
       "availability_verified_at": "2026-12-04T09:57:28Z",
       "first_seen_date": "2026-12-04",
-      "last_validated_date": "2026-12-14",
-      "days_listed": 10,
+      "last_validated_date": "2026-12-15",
+      "days_listed": 11,
       "cc_source_domain_count": 2,
       "cc_backlink_history": [
         {
@@ -3549,45 +3588,6 @@
       "phase2_reason": "real estate agent name"
     },
     {
-      "name": "paradisepartylimos.com",
-      "tld": "com",
-      "dropped_date": "2026-11-29",
-      "wayback_snapshots": 114,
-      "wayback_last_snapshot": "2026-02-07",
-      "open_page_rank": 0.0,
-      "cert_history": true,
-      "previous_registrar": null,
-      "score": 45,
-      "registrars": [
-        {
-          "name": "Namecheap",
-          "url": "https://namecheap.pxf.io/WO655J?u=https%3A%2F%2Fwww.namecheap.com%2Fdomains%2Fregistration%2Fresults%2F%3Fdomain%3Dparadisepartylimos.com"
-        },
-        {
-          "name": "NameSilo",
-          "url": "https://www.namesilo.com/domain/search-domains?query=paradisepartylimos.com&rid=36a0644du"
-        },
-        {
-          "name": "Dynadot",
-          "url": "https://www.dynadot.com/domain/search?domain=paradisepartylimos.com&rscreg=domainsifter"
-        }
-      ],
-      "rdap_status": [],
-      "rdap_expiration": null,
-      "availability_verified_at": "2026-11-30T09:59:08Z",
-      "first_seen_date": "2026-11-30",
-      "last_validated_date": "2026-12-14",
-      "days_listed": 14,
-      "cc_source_domain_count": null,
-      "cc_backlink_history": null,
-      "verdict": "Caution",
-      "wayback_unknown": null,
-      "wayback_unknown_attempts": null,
-      "snapshot_category": "empty",
-      "snapshot_classifier_version": "v3",
-      "phase2_reason": "event service brand clearly branded"
-    },
-    {
       "name": "businesstraveller.net",
       "tld": "net",
       "dropped_date": "2026-12-13",
@@ -3615,8 +3615,8 @@
       "rdap_expiration": null,
       "availability_verified_at": "2026-12-13T10:06:43Z",
       "first_seen_date": "2026-12-13",
-      "last_validated_date": "2026-12-14",
-      "days_listed": 1,
+      "last_validated_date": "2026-12-15",
+      "days_listed": 2,
       "cc_source_domain_count": null,
       "cc_backlink_history": null,
       "verdict": "Caution",
@@ -3654,8 +3654,8 @@
       "rdap_expiration": null,
       "availability_verified_at": "2026-12-13T11:46:14Z",
       "first_seen_date": "2026-12-13",
-      "last_validated_date": "2026-12-14",
-      "days_listed": 1,
+      "last_validated_date": "2026-12-15",
+      "days_listed": 2,
       "cc_source_domain_count": 1,
       "cc_backlink_history": [
         {
@@ -3691,70 +3691,6 @@
       "phase2_reason": "ace tattoo artist network"
     },
     {
-      "name": "riversideproperties.net",
-      "tld": "net",
-      "dropped_date": "2026-12-13",
-      "wayback_snapshots": 1870,
-      "wayback_last_snapshot": "2026-05-12",
-      "open_page_rank": 0.18,
-      "cert_history": true,
-      "previous_registrar": null,
-      "score": 44,
-      "registrars": [
-        {
-          "name": "Namecheap",
-          "url": "https://namecheap.pxf.io/WO655J?u=https%3A%2F%2Fwww.namecheap.com%2Fdomains%2Fregistration%2Fresults%2F%3Fdomain%3Driversideproperties.net"
-        },
-        {
-          "name": "NameSilo",
-          "url": "https://www.namesilo.com/domain/search-domains?query=riversideproperties.net&rid=36a0644du"
-        },
-        {
-          "name": "Dynadot",
-          "url": "https://www.dynadot.com/domain/search?domain=riversideproperties.net&rscreg=domainsifter"
-        }
-      ],
-      "rdap_status": [],
-      "rdap_expiration": null,
-      "availability_verified_at": "2026-12-14T10:04:54Z",
-      "first_seen_date": "2026-12-14",
-      "last_validated_date": "2026-12-14",
-      "days_listed": 0,
-      "cc_source_domain_count": 1,
-      "cc_backlink_history": [
-        {
-          "release": "cc-main-2026-sep-oct-nov",
-          "source_domain_count": 1
-        },
-        {
-          "release": "cc-main-2026-aug-sep-oct",
-          "source_domain_count": 1
-        },
-        {
-          "release": "cc-main-2026-jul-aug-sep",
-          "source_domain_count": 1
-        },
-        {
-          "release": "cc-main-2026-jun-jul-aug",
-          "source_domain_count": null
-        },
-        {
-          "release": "cc-main-2026-may-jun-jul",
-          "source_domain_count": 1
-        },
-        {
-          "release": "cc-main-2026-apr-may-jun",
-          "source_domain_count": 1
-        }
-      ],
-      "verdict": "Caution",
-      "wayback_unknown": null,
-      "wayback_unknown_attempts": null,
-      "snapshot_category": "parked",
-      "snapshot_classifier_version": "v3",
-      "phase2_reason": "real estate branded"
-    },
-    {
       "name": "tidierthanamother.com",
       "tld": "com",
       "dropped_date": "2026-12-14",
@@ -3782,8 +3718,8 @@
       "rdap_expiration": null,
       "availability_verified_at": "2026-12-14T11:35:29Z",
       "first_seen_date": "2026-12-14",
-      "last_validated_date": "2026-12-14",
-      "days_listed": 0,
+      "last_validated_date": "2026-12-15",
+      "days_listed": 1,
       "cc_source_domain_count": null,
       "cc_backlink_history": null,
       "verdict": "Caution",
@@ -3821,8 +3757,8 @@
       "rdap_expiration": null,
       "availability_verified_at": "2026-12-12T11:36:27Z",
       "first_seen_date": "2026-12-12",
-      "last_validated_date": "2026-12-14",
-      "days_listed": 2,
+      "last_validated_date": "2026-12-15",
+      "days_listed": 3,
       "cc_source_domain_count": 2,
       "cc_backlink_history": [
         {
@@ -3885,8 +3821,8 @@
       "rdap_expiration": null,
       "availability_verified_at": "2026-12-11T11:55:20Z",
       "first_seen_date": "2026-12-11",
-      "last_validated_date": "2026-12-14",
-      "days_listed": 3,
+      "last_validated_date": "2026-12-15",
+      "days_listed": 4,
       "cc_source_domain_count": 188,
       "cc_backlink_history": [
         {
@@ -3949,8 +3885,8 @@
       "rdap_expiration": null,
       "availability_verified_at": "2026-12-10T10:25:24Z",
       "first_seen_date": "2026-12-10",
-      "last_validated_date": "2026-12-14",
-      "days_listed": 4,
+      "last_validated_date": "2026-12-15",
+      "days_listed": 5,
       "cc_source_domain_count": null,
       "cc_backlink_history": null,
       "verdict": "Caution",
@@ -3988,8 +3924,8 @@
       "rdap_expiration": null,
       "availability_verified_at": "2026-12-09T10:03:22Z",
       "first_seen_date": "2026-12-09",
-      "last_validated_date": "2026-12-14",
-      "days_listed": 5,
+      "last_validated_date": "2026-12-15",
+      "days_listed": 6,
       "cc_source_domain_count": 2,
       "cc_backlink_history": [
         {
@@ -4052,8 +3988,8 @@
       "rdap_expiration": null,
       "availability_verified_at": "2026-12-07T10:00:31Z",
       "first_seen_date": "2026-12-07",
-      "last_validated_date": "2026-12-14",
-      "days_listed": 7,
+      "last_validated_date": "2026-12-15",
+      "days_listed": 8,
       "cc_source_domain_count": 2,
       "cc_backlink_history": [
         {
@@ -4116,8 +4052,8 @@
       "rdap_expiration": null,
       "availability_verified_at": "2026-12-07T10:01:21Z",
       "first_seen_date": "2026-12-07",
-      "last_validated_date": "2026-12-14",
-      "days_listed": 7,
+      "last_validated_date": "2026-12-15",
+      "days_listed": 8,
       "cc_source_domain_count": 1,
       "cc_backlink_history": [
         {
@@ -4180,8 +4116,8 @@
       "rdap_expiration": null,
       "availability_verified_at": "2026-12-04T10:01:27Z",
       "first_seen_date": "2026-12-04",
-      "last_validated_date": "2026-12-14",
-      "days_listed": 10,
+      "last_validated_date": "2026-12-15",
+      "days_listed": 11,
       "cc_source_domain_count": null,
       "cc_backlink_history": null,
       "verdict": "Caution",
@@ -4219,8 +4155,8 @@
       "rdap_expiration": null,
       "availability_verified_at": "2026-12-03T10:05:29Z",
       "first_seen_date": "2026-12-03",
-      "last_validated_date": "2026-12-14",
-      "days_listed": 11,
+      "last_validated_date": "2026-12-15",
+      "days_listed": 12,
       "cc_source_domain_count": null,
       "cc_backlink_history": null,
       "verdict": "Caution",
@@ -4258,8 +4194,8 @@
       "rdap_expiration": null,
       "availability_verified_at": "2026-12-03T10:04:08Z",
       "first_seen_date": "2026-12-03",
-      "last_validated_date": "2026-12-14",
-      "days_listed": 11,
+      "last_validated_date": "2026-12-15",
+      "days_listed": 12,
       "cc_source_domain_count": null,
       "cc_backlink_history": null,
       "verdict": "Caution",
@@ -4268,6 +4204,70 @@
       "snapshot_category": "legitimate",
       "snapshot_classifier_version": "v3",
       "phase2_reason": "clear product, memorable"
+    },
+    {
+      "name": "riversideproperties.net",
+      "tld": "net",
+      "dropped_date": "2026-12-13",
+      "wayback_snapshots": 1870,
+      "wayback_last_snapshot": "2026-05-12",
+      "open_page_rank": 0.18,
+      "cert_history": true,
+      "previous_registrar": null,
+      "score": 44,
+      "registrars": [
+        {
+          "name": "Namecheap",
+          "url": "https://namecheap.pxf.io/WO655J?u=https%3A%2F%2Fwww.namecheap.com%2Fdomains%2Fregistration%2Fresults%2F%3Fdomain%3Driversideproperties.net"
+        },
+        {
+          "name": "NameSilo",
+          "url": "https://www.namesilo.com/domain/search-domains?query=riversideproperties.net&rid=36a0644du"
+        },
+        {
+          "name": "Dynadot",
+          "url": "https://www.dynadot.com/domain/search?domain=riversideproperties.net&rscreg=domainsifter"
+        }
+      ],
+      "rdap_status": [],
+      "rdap_expiration": null,
+      "availability_verified_at": "2026-12-14T10:04:54Z",
+      "first_seen_date": "2026-12-14",
+      "last_validated_date": "2026-12-15",
+      "days_listed": 1,
+      "cc_source_domain_count": 1,
+      "cc_backlink_history": [
+        {
+          "release": "cc-main-2026-sep-oct-nov",
+          "source_domain_count": 1
+        },
+        {
+          "release": "cc-main-2026-aug-sep-oct",
+          "source_domain_count": 1
+        },
+        {
+          "release": "cc-main-2026-jul-aug-sep",
+          "source_domain_count": 1
+        },
+        {
+          "release": "cc-main-2026-jun-jul-aug",
+          "source_domain_count": null
+        },
+        {
+          "release": "cc-main-2026-may-jun-jul",
+          "source_domain_count": 1
+        },
+        {
+          "release": "cc-main-2026-apr-may-jun",
+          "source_domain_count": 1
+        }
+      ],
+      "verdict": "Caution",
+      "wayback_unknown": null,
+      "wayback_unknown_attempts": null,
+      "snapshot_category": "parked",
+      "snapshot_classifier_version": "v3",
+      "phase2_reason": "real estate branded"
     },
     {
       "name": "regencyproperties.net",
@@ -4297,8 +4297,8 @@
       "rdap_expiration": null,
       "availability_verified_at": "2026-12-13T10:02:15Z",
       "first_seen_date": "2026-12-13",
-      "last_validated_date": "2026-12-14",
-      "days_listed": 1,
+      "last_validated_date": "2026-12-15",
+      "days_listed": 2,
       "cc_source_domain_count": 1,
       "cc_backlink_history": [
         {
@@ -4361,8 +4361,8 @@
       "rdap_expiration": null,
       "availability_verified_at": "2026-12-12T09:59:04Z",
       "first_seen_date": "2026-12-12",
-      "last_validated_date": "2026-12-14",
-      "days_listed": 2,
+      "last_validated_date": "2026-12-15",
+      "days_listed": 3,
       "cc_source_domain_count": 2,
       "cc_backlink_history": [
         {
@@ -4425,8 +4425,8 @@
       "rdap_expiration": null,
       "availability_verified_at": "2026-12-06T10:07:48Z",
       "first_seen_date": "2026-12-06",
-      "last_validated_date": "2026-12-14",
-      "days_listed": 8,
+      "last_validated_date": "2026-12-15",
+      "days_listed": 9,
       "cc_source_domain_count": 1,
       "cc_backlink_history": [
         {
@@ -4462,6 +4462,109 @@
       "phase2_reason": "creative agency clear brand"
     },
     {
+      "name": "attorneykilleen.com",
+      "tld": "com",
+      "dropped_date": "2026-12-15",
+      "wayback_snapshots": 57,
+      "wayback_last_snapshot": "2025-03-04",
+      "open_page_rank": 0.0,
+      "cert_history": true,
+      "previous_registrar": null,
+      "score": 43,
+      "registrars": [
+        {
+          "name": "Namecheap",
+          "url": "https://namecheap.pxf.io/WO655J?u=https%3A%2F%2Fwww.namecheap.com%2Fdomains%2Fregistration%2Fresults%2F%3Fdomain%3Dattorneykilleen.com"
+        },
+        {
+          "name": "NameSilo",
+          "url": "https://www.namesilo.com/domain/search-domains?query=attorneykilleen.com&rid=36a0644du"
+        },
+        {
+          "name": "Dynadot",
+          "url": "https://www.dynadot.com/domain/search?domain=attorneykilleen.com&rscreg=domainsifter"
+        }
+      ],
+      "rdap_status": [],
+      "rdap_expiration": null,
+      "availability_verified_at": "2026-12-15T10:14:54Z",
+      "first_seen_date": "2026-12-15",
+      "last_validated_date": "2026-12-15",
+      "days_listed": 0,
+      "cc_source_domain_count": null,
+      "cc_backlink_history": null,
+      "verdict": "Caution",
+      "wayback_unknown": null,
+      "wayback_unknown_attempts": null,
+      "snapshot_category": "parked",
+      "snapshot_classifier_version": "v3",
+      "phase2_reason": "clear law firm location based brand"
+    },
+    {
+      "name": "centerlecorbusier.com",
+      "tld": "com",
+      "dropped_date": "2026-12-15",
+      "wayback_snapshots": 3107,
+      "wayback_last_snapshot": "2026-10-04",
+      "open_page_rank": 1.05,
+      "cert_history": null,
+      "previous_registrar": null,
+      "score": 43,
+      "registrars": [
+        {
+          "name": "Namecheap",
+          "url": "https://namecheap.pxf.io/WO655J?u=https%3A%2F%2Fwww.namecheap.com%2Fdomains%2Fregistration%2Fresults%2F%3Fdomain%3Dcenterlecorbusier.com"
+        },
+        {
+          "name": "NameSilo",
+          "url": "https://www.namesilo.com/domain/search-domains?query=centerlecorbusier.com&rid=36a0644du"
+        },
+        {
+          "name": "Dynadot",
+          "url": "https://www.dynadot.com/domain/search?domain=centerlecorbusier.com&rscreg=domainsifter"
+        }
+      ],
+      "rdap_status": [],
+      "rdap_expiration": null,
+      "availability_verified_at": "2026-12-15T11:43:23Z",
+      "first_seen_date": "2026-12-15",
+      "last_validated_date": "2026-12-15",
+      "days_listed": 0,
+      "cc_source_domain_count": 14,
+      "cc_backlink_history": [
+        {
+          "release": "cc-main-2026-sep-oct-nov",
+          "source_domain_count": 14
+        },
+        {
+          "release": "cc-main-2026-aug-sep-oct",
+          "source_domain_count": 11
+        },
+        {
+          "release": "cc-main-2026-jul-aug-sep",
+          "source_domain_count": 10
+        },
+        {
+          "release": "cc-main-2026-jun-jul-aug",
+          "source_domain_count": 12
+        },
+        {
+          "release": "cc-main-2026-may-jun-jul",
+          "source_domain_count": 15
+        },
+        {
+          "release": "cc-main-2026-apr-may-jun",
+          "source_domain_count": 16
+        }
+      ],
+      "verdict": "Caution",
+      "wayback_unknown": null,
+      "wayback_unknown_attempts": null,
+      "snapshot_category": "parked",
+      "snapshot_classifier_version": "v3",
+      "phase2_reason": "architecture studio, design clear"
+    },
+    {
       "name": "thebarberworks.com",
       "tld": "com",
       "dropped_date": "2026-12-13",
@@ -4489,8 +4592,8 @@
       "rdap_expiration": null,
       "availability_verified_at": "2026-12-14T10:05:19Z",
       "first_seen_date": "2026-12-14",
-      "last_validated_date": "2026-12-14",
-      "days_listed": 0,
+      "last_validated_date": "2026-12-15",
+      "days_listed": 1,
       "cc_source_domain_count": 0,
       "cc_backlink_history": [
         {
@@ -4553,8 +4656,8 @@
       "rdap_expiration": null,
       "availability_verified_at": "2026-12-13T09:58:39Z",
       "first_seen_date": "2026-12-13",
-      "last_validated_date": "2026-12-14",
-      "days_listed": 1,
+      "last_validated_date": "2026-12-15",
+      "days_listed": 2,
       "cc_source_domain_count": 1,
       "cc_backlink_history": [
         {
@@ -4617,8 +4720,8 @@
       "rdap_expiration": null,
       "availability_verified_at": "2026-12-12T09:58:55Z",
       "first_seen_date": "2026-12-12",
-      "last_validated_date": "2026-12-14",
-      "days_listed": 2,
+      "last_validated_date": "2026-12-15",
+      "days_listed": 3,
       "cc_source_domain_count": 1,
       "cc_backlink_history": [
         {
@@ -4681,8 +4784,8 @@
       "rdap_expiration": null,
       "availability_verified_at": "2026-12-11T11:47:11Z",
       "first_seen_date": "2026-12-11",
-      "last_validated_date": "2026-12-14",
-      "days_listed": 3,
+      "last_validated_date": "2026-12-15",
+      "days_listed": 4,
       "cc_source_domain_count": null,
       "cc_backlink_history": [
         {
@@ -4745,8 +4848,8 @@
       "rdap_expiration": null,
       "availability_verified_at": "2026-12-11T10:02:26Z",
       "first_seen_date": "2026-12-11",
-      "last_validated_date": "2026-12-14",
-      "days_listed": 3,
+      "last_validated_date": "2026-12-15",
+      "days_listed": 4,
       "cc_source_domain_count": null,
       "cc_backlink_history": [
         {
@@ -4782,70 +4885,6 @@
       "phase2_reason": "clear communications brand"
     },
     {
-      "name": "alternatecover.com",
-      "tld": "com",
-      "dropped_date": "2026-12-08",
-      "wayback_snapshots": 10094,
-      "wayback_last_snapshot": "2026-10-11",
-      "open_page_rank": 0.94,
-      "cert_history": null,
-      "previous_registrar": null,
-      "score": 43,
-      "registrars": [
-        {
-          "name": "Namecheap",
-          "url": "https://namecheap.pxf.io/WO655J?u=https%3A%2F%2Fwww.namecheap.com%2Fdomains%2Fregistration%2Fresults%2F%3Fdomain%3Dalternatecover.com"
-        },
-        {
-          "name": "NameSilo",
-          "url": "https://www.namesilo.com/domain/search-domains?query=alternatecover.com&rid=36a0644du"
-        },
-        {
-          "name": "Dynadot",
-          "url": "https://www.dynadot.com/domain/search?domain=alternatecover.com&rscreg=domainsifter"
-        }
-      ],
-      "rdap_status": [],
-      "rdap_expiration": null,
-      "availability_verified_at": "2026-12-10T10:02:52Z",
-      "first_seen_date": "2026-12-10",
-      "last_validated_date": "2026-12-14",
-      "days_listed": 4,
-      "cc_source_domain_count": 12,
-      "cc_backlink_history": [
-        {
-          "release": "cc-main-2026-sep-oct-nov",
-          "source_domain_count": 12
-        },
-        {
-          "release": "cc-main-2026-aug-sep-oct",
-          "source_domain_count": 12
-        },
-        {
-          "release": "cc-main-2026-jul-aug-sep",
-          "source_domain_count": 15
-        },
-        {
-          "release": "cc-main-2026-jun-jul-aug",
-          "source_domain_count": 15
-        },
-        {
-          "release": "cc-main-2026-may-jun-jul",
-          "source_domain_count": 16
-        },
-        {
-          "release": "cc-main-2026-apr-may-jun",
-          "source_domain_count": 18
-        }
-      ],
-      "verdict": "Caution",
-      "wayback_unknown": null,
-      "wayback_unknown_attempts": null,
-      "snapshot_category": "parked",
-      "snapshot_classifier_version": "v3",
-      "phase2_reason": "clear insurance/services angle"
-    },
-    {
       "name": "continuumhosting.com",
       "tld": "com",
       "dropped_date": "2026-12-09",
@@ -4873,8 +4912,8 @@
       "rdap_expiration": null,
       "availability_verified_at": "2026-12-09T10:37:09Z",
       "first_seen_date": "2026-12-09",
-      "last_validated_date": "2026-12-14",
-      "days_listed": 5,
+      "last_validated_date": "2026-12-15",
+      "days_listed": 6,
       "cc_source_domain_count": null,
       "cc_backlink_history": null,
       "verdict": "Caution",
@@ -4912,8 +4951,8 @@
       "rdap_expiration": null,
       "availability_verified_at": "2026-12-07T10:00:49Z",
       "first_seen_date": "2026-12-07",
-      "last_validated_date": "2026-12-14",
-      "days_listed": 7,
+      "last_validated_date": "2026-12-15",
+      "days_listed": 8,
       "cc_source_domain_count": 1,
       "cc_backlink_history": [
         {
@@ -4976,8 +5015,8 @@
       "rdap_expiration": null,
       "availability_verified_at": "2026-12-07T10:00:36Z",
       "first_seen_date": "2026-12-07",
-      "last_validated_date": "2026-12-14",
-      "days_listed": 7,
+      "last_validated_date": "2026-12-15",
+      "days_listed": 8,
       "cc_source_domain_count": 1,
       "cc_backlink_history": [
         {
@@ -5040,8 +5079,8 @@
       "rdap_expiration": null,
       "availability_verified_at": "2026-12-04T09:58:59Z",
       "first_seen_date": "2026-12-04",
-      "last_validated_date": "2026-12-14",
-      "days_listed": 10,
+      "last_validated_date": "2026-12-15",
+      "days_listed": 11,
       "cc_source_domain_count": null,
       "cc_backlink_history": null,
       "verdict": "Caution",
@@ -5079,8 +5118,8 @@
       "rdap_expiration": null,
       "availability_verified_at": "2026-12-04T09:57:21Z",
       "first_seen_date": "2026-12-04",
-      "last_validated_date": "2026-12-14",
-      "days_listed": 10,
+      "last_validated_date": "2026-12-15",
+      "days_listed": 11,
       "cc_source_domain_count": null,
       "cc_backlink_history": null,
       "verdict": "Caution",
@@ -5118,8 +5157,8 @@
       "rdap_expiration": null,
       "availability_verified_at": "2026-12-04T09:57:56Z",
       "first_seen_date": "2026-12-04",
-      "last_validated_date": "2026-12-14",
-      "days_listed": 10,
+      "last_validated_date": "2026-12-15",
+      "days_listed": 11,
       "cc_source_domain_count": 1,
       "cc_backlink_history": [
         {
@@ -5182,8 +5221,8 @@
       "rdap_expiration": null,
       "availability_verified_at": "2026-12-04T10:01:09Z",
       "first_seen_date": "2026-12-04",
-      "last_validated_date": "2026-12-14",
-      "days_listed": 10,
+      "last_validated_date": "2026-12-15",
+      "days_listed": 11,
       "cc_source_domain_count": null,
       "cc_backlink_history": [
         {
@@ -5246,8 +5285,8 @@
       "rdap_expiration": null,
       "availability_verified_at": "2026-12-04T09:58:28Z",
       "first_seen_date": "2026-12-04",
-      "last_validated_date": "2026-12-14",
-      "days_listed": 10,
+      "last_validated_date": "2026-12-15",
+      "days_listed": 11,
       "cc_source_domain_count": 1,
       "cc_backlink_history": [
         {
@@ -5310,8 +5349,8 @@
       "rdap_expiration": null,
       "availability_verified_at": "2026-12-03T10:05:16Z",
       "first_seen_date": "2026-12-03",
-      "last_validated_date": "2026-12-14",
-      "days_listed": 11,
+      "last_validated_date": "2026-12-15",
+      "days_listed": 12,
       "cc_source_domain_count": null,
       "cc_backlink_history": null,
       "verdict": "Caution",
@@ -5349,8 +5388,8 @@
       "rdap_expiration": null,
       "availability_verified_at": "2026-12-03T10:03:25Z",
       "first_seen_date": "2026-12-03",
-      "last_validated_date": "2026-12-14",
-      "days_listed": 11,
+      "last_validated_date": "2026-12-15",
+      "days_listed": 12,
       "cc_source_domain_count": 1,
       "cc_backlink_history": [
         {
@@ -5413,8 +5452,8 @@
       "rdap_expiration": null,
       "availability_verified_at": "2026-12-03T10:04:47Z",
       "first_seen_date": "2026-12-03",
-      "last_validated_date": "2026-12-14",
-      "days_listed": 11,
+      "last_validated_date": "2026-12-15",
+      "days_listed": 12,
       "cc_source_domain_count": null,
       "cc_backlink_history": null,
       "verdict": "Caution",
@@ -5452,8 +5491,8 @@
       "rdap_expiration": null,
       "availability_verified_at": "2026-12-01T09:59:34Z",
       "first_seen_date": "2026-12-01",
-      "last_validated_date": "2026-12-14",
-      "days_listed": 13,
+      "last_validated_date": "2026-12-15",
+      "days_listed": 14,
       "cc_source_domain_count": 1,
       "cc_backlink_history": [
         {
@@ -5516,8 +5555,8 @@
       "rdap_expiration": null,
       "availability_verified_at": "2026-12-01T09:59:23Z",
       "first_seen_date": "2026-12-01",
-      "last_validated_date": "2026-12-14",
-      "days_listed": 13,
+      "last_validated_date": "2026-12-15",
+      "days_listed": 14,
       "cc_source_domain_count": 2,
       "cc_backlink_history": [
         {
@@ -5553,6 +5592,45 @@
       "phase2_reason": "real words, utility service brand"
     },
     {
+      "name": "greatfallshardwood.com",
+      "tld": "com",
+      "dropped_date": "2026-12-15",
+      "wayback_snapshots": 830,
+      "wayback_last_snapshot": "2022-08-13",
+      "open_page_rank": 0.0,
+      "cert_history": null,
+      "previous_registrar": null,
+      "score": 42,
+      "registrars": [
+        {
+          "name": "Namecheap",
+          "url": "https://namecheap.pxf.io/WO655J?u=https%3A%2F%2Fwww.namecheap.com%2Fdomains%2Fregistration%2Fresults%2F%3Fdomain%3Dgreatfallshardwood.com"
+        },
+        {
+          "name": "NameSilo",
+          "url": "https://www.namesilo.com/domain/search-domains?query=greatfallshardwood.com&rid=36a0644du"
+        },
+        {
+          "name": "Dynadot",
+          "url": "https://www.dynadot.com/domain/search?domain=greatfallshardwood.com&rscreg=domainsifter"
+        }
+      ],
+      "rdap_status": [],
+      "rdap_expiration": null,
+      "availability_verified_at": "2026-12-15T10:31:13Z",
+      "first_seen_date": "2026-12-15",
+      "last_validated_date": "2026-12-15",
+      "days_listed": 0,
+      "cc_source_domain_count": null,
+      "cc_backlink_history": null,
+      "verdict": "Caution",
+      "wayback_unknown": null,
+      "wayback_unknown_attempts": null,
+      "snapshot_category": "parked",
+      "snapshot_classifier_version": "v3",
+      "phase2_reason": "geographic + product clear, memorable"
+    },
+    {
       "name": "thecourtyardlondon.com",
       "tld": "com",
       "dropped_date": "2026-12-13",
@@ -5580,8 +5658,8 @@
       "rdap_expiration": null,
       "availability_verified_at": "2026-12-14T10:05:05Z",
       "first_seen_date": "2026-12-14",
-      "last_validated_date": "2026-12-14",
-      "days_listed": 0,
+      "last_validated_date": "2026-12-15",
+      "days_listed": 1,
       "cc_source_domain_count": null,
       "cc_backlink_history": null,
       "verdict": "Caution",
@@ -5619,8 +5697,8 @@
       "rdap_expiration": null,
       "availability_verified_at": "2026-12-13T10:10:23Z",
       "first_seen_date": "2026-12-13",
-      "last_validated_date": "2026-12-14",
-      "days_listed": 1,
+      "last_validated_date": "2026-12-15",
+      "days_listed": 2,
       "cc_source_domain_count": null,
       "cc_backlink_history": null,
       "verdict": "Caution",
@@ -5658,8 +5736,8 @@
       "rdap_expiration": null,
       "availability_verified_at": "2026-12-12T11:45:01Z",
       "first_seen_date": "2026-12-12",
-      "last_validated_date": "2026-12-14",
-      "days_listed": 2,
+      "last_validated_date": "2026-12-15",
+      "days_listed": 3,
       "cc_source_domain_count": null,
       "cc_backlink_history": [
         {
@@ -5722,8 +5800,8 @@
       "rdap_expiration": null,
       "availability_verified_at": "2026-12-12T09:59:00Z",
       "first_seen_date": "2026-12-12",
-      "last_validated_date": "2026-12-14",
-      "days_listed": 2,
+      "last_validated_date": "2026-12-15",
+      "days_listed": 3,
       "cc_source_domain_count": null,
       "cc_backlink_history": null,
       "verdict": "Caution",
@@ -5761,8 +5839,8 @@
       "rdap_expiration": null,
       "availability_verified_at": "2026-12-12T11:55:41Z",
       "first_seen_date": "2026-12-12",
-      "last_validated_date": "2026-12-14",
-      "days_listed": 2,
+      "last_validated_date": "2026-12-15",
+      "days_listed": 3,
       "cc_source_domain_count": null,
       "cc_backlink_history": [
         {
@@ -5825,8 +5903,8 @@
       "rdap_expiration": null,
       "availability_verified_at": "2026-12-10T10:03:32Z",
       "first_seen_date": "2026-12-10",
-      "last_validated_date": "2026-12-14",
-      "days_listed": 4,
+      "last_validated_date": "2026-12-15",
+      "days_listed": 5,
       "cc_source_domain_count": null,
       "cc_backlink_history": null,
       "verdict": "Caution",
@@ -5864,8 +5942,8 @@
       "rdap_expiration": null,
       "availability_verified_at": "2026-12-09T10:02:26Z",
       "first_seen_date": "2026-12-09",
-      "last_validated_date": "2026-12-14",
-      "days_listed": 5,
+      "last_validated_date": "2026-12-15",
+      "days_listed": 6,
       "cc_source_domain_count": 1,
       "cc_backlink_history": [
         {
@@ -5901,45 +5979,6 @@
       "phase2_reason": "landscape design service clear"
     },
     {
-      "name": "futuregenerationsinc.com",
-      "tld": "com",
-      "dropped_date": "2026-12-05",
-      "wayback_snapshots": 63,
-      "wayback_last_snapshot": "2024-07-18",
-      "open_page_rank": 0.0,
-      "cert_history": true,
-      "previous_registrar": null,
-      "score": 42,
-      "registrars": [
-        {
-          "name": "Namecheap",
-          "url": "https://namecheap.pxf.io/WO655J?u=https%3A%2F%2Fwww.namecheap.com%2Fdomains%2Fregistration%2Fresults%2F%3Fdomain%3Dfuturegenerationsinc.com"
-        },
-        {
-          "name": "NameSilo",
-          "url": "https://www.namesilo.com/domain/search-domains?query=futuregenerationsinc.com&rid=36a0644du"
-        },
-        {
-          "name": "Dynadot",
-          "url": "https://www.dynadot.com/domain/search?domain=futuregenerationsinc.com&rscreg=domainsifter"
-        }
-      ],
-      "rdap_status": [],
-      "rdap_expiration": null,
-      "availability_verified_at": "2026-12-07T10:00:45Z",
-      "first_seen_date": "2026-12-07",
-      "last_validated_date": "2026-12-14",
-      "days_listed": 7,
-      "cc_source_domain_count": null,
-      "cc_backlink_history": null,
-      "verdict": "Caution",
-      "wayback_unknown": null,
-      "wayback_unknown_attempts": null,
-      "snapshot_category": "parked",
-      "snapshot_classifier_version": "v3",
-      "phase2_reason": null
-    },
-    {
       "name": "hoodcommunications.com",
       "tld": "com",
       "dropped_date": "2026-12-03",
@@ -5967,8 +6006,8 @@
       "rdap_expiration": null,
       "availability_verified_at": "2026-12-06T10:07:23Z",
       "first_seen_date": "2026-12-06",
-      "last_validated_date": "2026-12-14",
-      "days_listed": 8,
+      "last_validated_date": "2026-12-15",
+      "days_listed": 9,
       "cc_source_domain_count": null,
       "cc_backlink_history": null,
       "verdict": "Caution",
@@ -6006,8 +6045,8 @@
       "rdap_expiration": null,
       "availability_verified_at": "2026-12-06T10:07:44Z",
       "first_seen_date": "2026-12-06",
-      "last_validated_date": "2026-12-14",
-      "days_listed": 8,
+      "last_validated_date": "2026-12-15",
+      "days_listed": 9,
       "cc_source_domain_count": null,
       "cc_backlink_history": null,
       "verdict": "Caution",
@@ -6045,8 +6084,8 @@
       "rdap_expiration": null,
       "availability_verified_at": "2026-12-03T10:02:45Z",
       "first_seen_date": "2026-12-03",
-      "last_validated_date": "2026-12-14",
-      "days_listed": 11,
+      "last_validated_date": "2026-12-15",
+      "days_listed": 12,
       "cc_source_domain_count": 3,
       "cc_backlink_history": [
         {
@@ -6109,8 +6148,8 @@
       "rdap_expiration": null,
       "availability_verified_at": "2026-12-03T10:02:49Z",
       "first_seen_date": "2026-12-03",
-      "last_validated_date": "2026-12-14",
-      "days_listed": 11,
+      "last_validated_date": "2026-12-15",
+      "days_listed": 12,
       "cc_source_domain_count": null,
       "cc_backlink_history": null,
       "verdict": "Caution",
@@ -6148,8 +6187,8 @@
       "rdap_expiration": null,
       "availability_verified_at": "2026-12-03T10:03:03Z",
       "first_seen_date": "2026-12-03",
-      "last_validated_date": "2026-12-14",
-      "days_listed": 11,
+      "last_validated_date": "2026-12-15",
+      "days_listed": 12,
       "cc_source_domain_count": 3,
       "cc_backlink_history": [
         {
@@ -6212,8 +6251,8 @@
       "rdap_expiration": null,
       "availability_verified_at": "2026-12-03T10:04:43Z",
       "first_seen_date": "2026-12-03",
-      "last_validated_date": "2026-12-14",
-      "days_listed": 11,
+      "last_validated_date": "2026-12-15",
+      "days_listed": 12,
       "cc_source_domain_count": 2,
       "cc_backlink_history": [
         {
@@ -6276,8 +6315,8 @@
       "rdap_expiration": null,
       "availability_verified_at": "2026-12-02T10:06:59Z",
       "first_seen_date": "2026-12-02",
-      "last_validated_date": "2026-12-14",
-      "days_listed": 12,
+      "last_validated_date": "2026-12-15",
+      "days_listed": 13,
       "cc_source_domain_count": null,
       "cc_backlink_history": [
         {
@@ -6340,8 +6379,8 @@
       "rdap_expiration": null,
       "availability_verified_at": "2026-12-02T10:07:04Z",
       "first_seen_date": "2026-12-02",
-      "last_validated_date": "2026-12-14",
-      "days_listed": 12,
+      "last_validated_date": "2026-12-15",
+      "days_listed": 13,
       "cc_source_domain_count": null,
       "cc_backlink_history": null,
       "verdict": "Caution",
@@ -6379,8 +6418,8 @@
       "rdap_expiration": null,
       "availability_verified_at": "2026-12-01T10:01:43Z",
       "first_seen_date": "2026-12-01",
-      "last_validated_date": "2026-12-14",
-      "days_listed": 13,
+      "last_validated_date": "2026-12-15",
+      "days_listed": 14,
       "cc_source_domain_count": null,
       "cc_backlink_history": null,
       "verdict": "Caution",
@@ -6389,109 +6428,6 @@
       "snapshot_category": "legitimate",
       "snapshot_classifier_version": "v3",
       "phase2_reason": "clear service, branded adjective"
-    },
-    {
-      "name": "coppercanyoncompletecare.com",
-      "tld": "com",
-      "dropped_date": "2026-11-29",
-      "wayback_snapshots": 3160,
-      "wayback_last_snapshot": "2020-02-18",
-      "open_page_rank": 0.09,
-      "cert_history": true,
-      "previous_registrar": null,
-      "score": 42,
-      "registrars": [
-        {
-          "name": "Namecheap",
-          "url": "https://namecheap.pxf.io/WO655J?u=https%3A%2F%2Fwww.namecheap.com%2Fdomains%2Fregistration%2Fresults%2F%3Fdomain%3Dcoppercanyoncompletecare.com"
-        },
-        {
-          "name": "NameSilo",
-          "url": "https://www.namesilo.com/domain/search-domains?query=coppercanyoncompletecare.com&rid=36a0644du"
-        },
-        {
-          "name": "Dynadot",
-          "url": "https://www.dynadot.com/domain/search?domain=coppercanyoncompletecare.com&rscreg=domainsifter"
-        }
-      ],
-      "rdap_status": [],
-      "rdap_expiration": null,
-      "availability_verified_at": "2026-11-30T09:58:47Z",
-      "first_seen_date": "2026-11-30",
-      "last_validated_date": "2026-12-14",
-      "days_listed": 14,
-      "cc_source_domain_count": 1,
-      "cc_backlink_history": [
-        {
-          "release": "cc-main-2026-sep-oct-nov",
-          "source_domain_count": 1
-        },
-        {
-          "release": "cc-main-2026-aug-sep-oct",
-          "source_domain_count": 1
-        },
-        {
-          "release": "cc-main-2026-jul-aug-sep",
-          "source_domain_count": 1
-        },
-        {
-          "release": "cc-main-2026-jun-jul-aug",
-          "source_domain_count": 2
-        },
-        {
-          "release": "cc-main-2026-may-jun-jul",
-          "source_domain_count": 3
-        },
-        {
-          "release": "cc-main-2026-apr-may-jun",
-          "source_domain_count": 3
-        }
-      ],
-      "verdict": "Caution",
-      "wayback_unknown": null,
-      "wayback_unknown_attempts": null,
-      "snapshot_category": "legitimate",
-      "snapshot_classifier_version": "v3",
-      "phase2_reason": "named healthcare service, branded"
-    },
-    {
-      "name": "emergencytreerepairs.com",
-      "tld": "com",
-      "dropped_date": "2026-11-29",
-      "wayback_snapshots": 76,
-      "wayback_last_snapshot": "2025-07-11",
-      "open_page_rank": 0.0,
-      "cert_history": true,
-      "previous_registrar": null,
-      "score": 42,
-      "registrars": [
-        {
-          "name": "Namecheap",
-          "url": "https://namecheap.pxf.io/WO655J?u=https%3A%2F%2Fwww.namecheap.com%2Fdomains%2Fregistration%2Fresults%2F%3Fdomain%3Demergencytreerepairs.com"
-        },
-        {
-          "name": "NameSilo",
-          "url": "https://www.namesilo.com/domain/search-domains?query=emergencytreerepairs.com&rid=36a0644du"
-        },
-        {
-          "name": "Dynadot",
-          "url": "https://www.dynadot.com/domain/search?domain=emergencytreerepairs.com&rscreg=domainsifter"
-        }
-      ],
-      "rdap_status": [],
-      "rdap_expiration": null,
-      "availability_verified_at": "2026-11-30T09:58:52Z",
-      "first_seen_date": "2026-11-30",
-      "last_validated_date": "2026-12-14",
-      "days_listed": 14,
-      "cc_source_domain_count": null,
-      "cc_backlink_history": null,
-      "verdict": "Caution",
-      "wayback_unknown": null,
-      "wayback_unknown_attempts": null,
-      "snapshot_category": "empty",
-      "snapshot_classifier_version": "v3",
-      "phase2_reason": "service category clear readable"
     },
     {
       "name": "asphaltcontractors.biz",
@@ -6521,8 +6457,8 @@
       "rdap_expiration": null,
       "availability_verified_at": "2026-12-09T10:01:49Z",
       "first_seen_date": "2026-12-09",
-      "last_validated_date": "2026-12-14",
-      "days_listed": 5,
+      "last_validated_date": "2026-12-15",
+      "days_listed": 6,
       "cc_source_domain_count": null,
       "cc_backlink_history": null,
       "verdict": "Caution",
@@ -6560,8 +6496,8 @@
       "rdap_expiration": null,
       "availability_verified_at": "2026-12-09T10:09:29Z",
       "first_seen_date": "2026-12-09",
-      "last_validated_date": "2026-12-14",
-      "days_listed": 5,
+      "last_validated_date": "2026-12-15",
+      "days_listed": 6,
       "cc_source_domain_count": null,
       "cc_backlink_history": null,
       "verdict": "Caution",
@@ -6599,8 +6535,8 @@
       "rdap_expiration": null,
       "availability_verified_at": "2026-12-07T10:00:04Z",
       "first_seen_date": "2026-12-07",
-      "last_validated_date": "2026-12-14",
-      "days_listed": 7,
+      "last_validated_date": "2026-12-15",
+      "days_listed": 8,
       "cc_source_domain_count": 2,
       "cc_backlink_history": [
         {
@@ -6663,8 +6599,8 @@
       "rdap_expiration": null,
       "availability_verified_at": "2026-12-07T10:00:24Z",
       "first_seen_date": "2026-12-07",
-      "last_validated_date": "2026-12-14",
-      "days_listed": 7,
+      "last_validated_date": "2026-12-15",
+      "days_listed": 8,
       "cc_source_domain_count": null,
       "cc_backlink_history": null,
       "verdict": "Caution",
@@ -6673,45 +6609,6 @@
       "snapshot_category": "parked",
       "snapshot_classifier_version": "v3",
       "phase2_reason": null
-    },
-    {
-      "name": "americanadvocates.net",
-      "tld": "net",
-      "dropped_date": "2026-12-14",
-      "wayback_snapshots": 47,
-      "wayback_last_snapshot": "2025-07-10",
-      "open_page_rank": 0.0,
-      "cert_history": true,
-      "previous_registrar": null,
-      "score": 41,
-      "registrars": [
-        {
-          "name": "Namecheap",
-          "url": "https://namecheap.pxf.io/WO655J?u=https%3A%2F%2Fwww.namecheap.com%2Fdomains%2Fregistration%2Fresults%2F%3Fdomain%3Damericanadvocates.net"
-        },
-        {
-          "name": "NameSilo",
-          "url": "https://www.namesilo.com/domain/search-domains?query=americanadvocates.net&rid=36a0644du"
-        },
-        {
-          "name": "Dynadot",
-          "url": "https://www.dynadot.com/domain/search?domain=americanadvocates.net&rscreg=domainsifter"
-        }
-      ],
-      "rdap_status": [],
-      "rdap_expiration": null,
-      "availability_verified_at": "2026-12-14T10:30:14Z",
-      "first_seen_date": "2026-12-14",
-      "last_validated_date": "2026-12-14",
-      "days_listed": 0,
-      "cc_source_domain_count": null,
-      "cc_backlink_history": null,
-      "verdict": "Caution",
-      "wayback_unknown": null,
-      "wayback_unknown_attempts": null,
-      "snapshot_category": "legitimate",
-      "snapshot_classifier_version": "v3",
-      "phase2_reason": "advocacy brand concept clearly"
     },
     {
       "name": "blairworkstransport.com",
@@ -6741,8 +6638,8 @@
       "rdap_expiration": null,
       "availability_verified_at": "2026-12-12T11:25:38Z",
       "first_seen_date": "2026-12-12",
-      "last_validated_date": "2026-12-14",
-      "days_listed": 2,
+      "last_validated_date": "2026-12-15",
+      "days_listed": 3,
       "cc_source_domain_count": null,
       "cc_backlink_history": null,
       "verdict": "Caution",
@@ -6780,8 +6677,8 @@
       "rdap_expiration": null,
       "availability_verified_at": "2026-12-06T10:08:25Z",
       "first_seen_date": "2026-12-06",
-      "last_validated_date": "2026-12-14",
-      "days_listed": 8,
+      "last_validated_date": "2026-12-15",
+      "days_listed": 9,
       "cc_source_domain_count": 1,
       "cc_backlink_history": [
         {
@@ -6844,8 +6741,8 @@
       "rdap_expiration": null,
       "availability_verified_at": "2026-12-05T09:45:15Z",
       "first_seen_date": "2026-12-05",
-      "last_validated_date": "2026-12-14",
-      "days_listed": 9,
+      "last_validated_date": "2026-12-15",
+      "days_listed": 10,
       "cc_source_domain_count": 1,
       "cc_backlink_history": [
         {
@@ -6908,8 +6805,8 @@
       "rdap_expiration": null,
       "availability_verified_at": "2026-12-03T10:02:23Z",
       "first_seen_date": "2026-12-03",
-      "last_validated_date": "2026-12-14",
-      "days_listed": 11,
+      "last_validated_date": "2026-12-15",
+      "days_listed": 12,
       "cc_source_domain_count": null,
       "cc_backlink_history": null,
       "verdict": "Caution",
@@ -6947,8 +6844,8 @@
       "rdap_expiration": null,
       "availability_verified_at": "2026-12-02T10:04:35Z",
       "first_seen_date": "2026-12-02",
-      "last_validated_date": "2026-12-14",
-      "days_listed": 12,
+      "last_validated_date": "2026-12-15",
+      "days_listed": 13,
       "cc_source_domain_count": null,
       "cc_backlink_history": [
         {
@@ -7011,8 +6908,8 @@
       "rdap_expiration": null,
       "availability_verified_at": "2026-12-08T10:04:30Z",
       "first_seen_date": "2026-12-08",
-      "last_validated_date": "2026-12-14",
-      "days_listed": 6,
+      "last_validated_date": "2026-12-15",
+      "days_listed": 7,
       "cc_source_domain_count": null,
       "cc_backlink_history": null,
       "verdict": "Caution",
@@ -7021,6 +6918,45 @@
       "snapshot_category": "empty",
       "snapshot_classifier_version": "v3",
       "phase2_reason": null
+    },
+    {
+      "name": "americanadvocates.net",
+      "tld": "net",
+      "dropped_date": "2026-12-14",
+      "wayback_snapshots": 47,
+      "wayback_last_snapshot": "2025-07-10",
+      "open_page_rank": 0.0,
+      "cert_history": true,
+      "previous_registrar": null,
+      "score": 41,
+      "registrars": [
+        {
+          "name": "Namecheap",
+          "url": "https://namecheap.pxf.io/WO655J?u=https%3A%2F%2Fwww.namecheap.com%2Fdomains%2Fregistration%2Fresults%2F%3Fdomain%3Damericanadvocates.net"
+        },
+        {
+          "name": "NameSilo",
+          "url": "https://www.namesilo.com/domain/search-domains?query=americanadvocates.net&rid=36a0644du"
+        },
+        {
+          "name": "Dynadot",
+          "url": "https://www.dynadot.com/domain/search?domain=americanadvocates.net&rscreg=domainsifter"
+        }
+      ],
+      "rdap_status": [],
+      "rdap_expiration": null,
+      "availability_verified_at": "2026-12-14T10:30:14Z",
+      "first_seen_date": "2026-12-14",
+      "last_validated_date": "2026-12-15",
+      "days_listed": 1,
+      "cc_source_domain_count": null,
+      "cc_backlink_history": null,
+      "verdict": "Caution",
+      "wayback_unknown": null,
+      "wayback_unknown_attempts": null,
+      "snapshot_category": "legitimate",
+      "snapshot_classifier_version": "v3",
+      "phase2_reason": "advocacy brand concept clearly"
     },
     {
       "name": "theeconomicenthusiast.com",
@@ -7050,8 +6986,8 @@
       "rdap_expiration": null,
       "availability_verified_at": "2026-12-08T10:04:57Z",
       "first_seen_date": "2026-12-08",
-      "last_validated_date": "2026-12-14",
-      "days_listed": 6,
+      "last_validated_date": "2026-12-15",
+      "days_listed": 7,
       "cc_source_domain_count": null,
       "cc_backlink_history": [
         {
@@ -7114,8 +7050,8 @@
       "rdap_expiration": null,
       "availability_verified_at": "2026-12-02T10:04:45Z",
       "first_seen_date": "2026-12-02",
-      "last_validated_date": "2026-12-14",
-      "days_listed": 12,
+      "last_validated_date": "2026-12-15",
+      "days_listed": 13,
       "cc_source_domain_count": 1,
       "cc_backlink_history": [
         {
@@ -7178,8 +7114,8 @@
       "rdap_expiration": null,
       "availability_verified_at": "2026-12-01T09:59:11Z",
       "first_seen_date": "2026-12-01",
-      "last_validated_date": "2026-12-14",
-      "days_listed": 13,
+      "last_validated_date": "2026-12-15",
+      "days_listed": 14,
       "cc_source_domain_count": null,
       "cc_backlink_history": null,
       "verdict": "Caution",
@@ -7217,8 +7153,8 @@
       "rdap_expiration": null,
       "availability_verified_at": "2026-12-01T09:59:16Z",
       "first_seen_date": "2026-12-01",
-      "last_validated_date": "2026-12-14",
-      "days_listed": 13,
+      "last_validated_date": "2026-12-15",
+      "days_listed": 14,
       "cc_source_domain_count": null,
       "cc_backlink_history": [
         {
@@ -7281,8 +7217,8 @@
       "rdap_expiration": null,
       "availability_verified_at": "2026-12-06T10:10:02Z",
       "first_seen_date": "2026-12-06",
-      "last_validated_date": "2026-12-14",
-      "days_listed": 8,
+      "last_validated_date": "2026-12-15",
+      "days_listed": 9,
       "cc_source_domain_count": 6,
       "cc_backlink_history": [
         {
@@ -7345,8 +7281,8 @@
       "rdap_expiration": null,
       "availability_verified_at": "2026-12-14T11:45:40Z",
       "first_seen_date": "2026-12-14",
-      "last_validated_date": "2026-12-14",
-      "days_listed": 0,
+      "last_validated_date": "2026-12-15",
+      "days_listed": 1,
       "cc_source_domain_count": null,
       "cc_backlink_history": [
         {
@@ -7409,8 +7345,8 @@
       "rdap_expiration": null,
       "availability_verified_at": "2026-12-12T09:58:52Z",
       "first_seen_date": "2026-12-12",
-      "last_validated_date": "2026-12-14",
-      "days_listed": 2,
+      "last_validated_date": "2026-12-15",
+      "days_listed": 3,
       "cc_source_domain_count": null,
       "cc_backlink_history": null,
       "verdict": "Caution",
@@ -7448,8 +7384,8 @@
       "rdap_expiration": null,
       "availability_verified_at": "2026-12-10T10:03:40Z",
       "first_seen_date": "2026-12-10",
-      "last_validated_date": "2026-12-14",
-      "days_listed": 4,
+      "last_validated_date": "2026-12-15",
+      "days_listed": 5,
       "cc_source_domain_count": null,
       "cc_backlink_history": null,
       "verdict": "Caution",
@@ -7487,8 +7423,8 @@
       "rdap_expiration": null,
       "availability_verified_at": "2026-12-09T10:33:51Z",
       "first_seen_date": "2026-12-09",
-      "last_validated_date": "2026-12-14",
-      "days_listed": 5,
+      "last_validated_date": "2026-12-15",
+      "days_listed": 6,
       "cc_source_domain_count": 1,
       "cc_backlink_history": [
         {
@@ -7551,8 +7487,8 @@
       "rdap_expiration": null,
       "availability_verified_at": "2026-12-09T10:02:00Z",
       "first_seen_date": "2026-12-09",
-      "last_validated_date": "2026-12-14",
-      "days_listed": 5,
+      "last_validated_date": "2026-12-15",
+      "days_listed": 6,
       "cc_source_domain_count": null,
       "cc_backlink_history": [
         {
@@ -7615,8 +7551,8 @@
       "rdap_expiration": null,
       "availability_verified_at": "2026-12-06T10:09:33Z",
       "first_seen_date": "2026-12-06",
-      "last_validated_date": "2026-12-14",
-      "days_listed": 8,
+      "last_validated_date": "2026-12-15",
+      "days_listed": 9,
       "cc_source_domain_count": null,
       "cc_backlink_history": [
         {
@@ -7679,8 +7615,8 @@
       "rdap_expiration": null,
       "availability_verified_at": "2026-12-05T09:46:31Z",
       "first_seen_date": "2026-12-05",
-      "last_validated_date": "2026-12-14",
-      "days_listed": 9,
+      "last_validated_date": "2026-12-15",
+      "days_listed": 10,
       "cc_source_domain_count": null,
       "cc_backlink_history": null,
       "verdict": "Caution",
@@ -7718,8 +7654,8 @@
       "rdap_expiration": null,
       "availability_verified_at": "2026-12-09T10:02:01Z",
       "first_seen_date": "2026-12-09",
-      "last_validated_date": "2026-12-14",
-      "days_listed": 5,
+      "last_validated_date": "2026-12-15",
+      "days_listed": 6,
       "cc_source_domain_count": null,
       "cc_backlink_history": null,
       "verdict": "Caution",
@@ -7757,8 +7693,8 @@
       "rdap_expiration": null,
       "availability_verified_at": "2026-12-10T10:46:23Z",
       "first_seen_date": "2026-12-10",
-      "last_validated_date": "2026-12-14",
-      "days_listed": 4,
+      "last_validated_date": "2026-12-15",
+      "days_listed": 5,
       "cc_source_domain_count": 6,
       "cc_backlink_history": [
         {
@@ -7821,8 +7757,8 @@
       "rdap_expiration": null,
       "availability_verified_at": "2026-12-10T10:05:58Z",
       "first_seen_date": "2026-12-10",
-      "last_validated_date": "2026-12-14",
-      "days_listed": 4,
+      "last_validated_date": "2026-12-15",
+      "days_listed": 5,
       "cc_source_domain_count": 5,
       "cc_backlink_history": [
         {
@@ -7885,8 +7821,8 @@
       "rdap_expiration": null,
       "availability_verified_at": "2026-12-14T11:50:10Z",
       "first_seen_date": "2026-12-14",
-      "last_validated_date": "2026-12-14",
-      "days_listed": 0,
+      "last_validated_date": "2026-12-15",
+      "days_listed": 1,
       "cc_source_domain_count": null,
       "cc_backlink_history": null,
       "verdict": "Caution",
@@ -7895,70 +7831,6 @@
       "snapshot_category": "parked",
       "snapshot_classifier_version": "v3",
       "phase2_reason": "clear auto service, memorable opener"
-    },
-    {
-      "name": "peterskitchen.net",
-      "tld": "net",
-      "dropped_date": "2026-12-13",
-      "wayback_snapshots": 2351,
-      "wayback_last_snapshot": "2026-08-10",
-      "open_page_rank": 0.3,
-      "cert_history": null,
-      "previous_registrar": null,
-      "score": 38,
-      "registrars": [
-        {
-          "name": "Namecheap",
-          "url": "https://namecheap.pxf.io/WO655J?u=https%3A%2F%2Fwww.namecheap.com%2Fdomains%2Fregistration%2Fresults%2F%3Fdomain%3Dpeterskitchen.net"
-        },
-        {
-          "name": "NameSilo",
-          "url": "https://www.namesilo.com/domain/search-domains?query=peterskitchen.net&rid=36a0644du"
-        },
-        {
-          "name": "Dynadot",
-          "url": "https://www.dynadot.com/domain/search?domain=peterskitchen.net&rscreg=domainsifter"
-        }
-      ],
-      "rdap_status": [],
-      "rdap_expiration": null,
-      "availability_verified_at": "2026-12-14T10:04:50Z",
-      "first_seen_date": "2026-12-14",
-      "last_validated_date": "2026-12-14",
-      "days_listed": 0,
-      "cc_source_domain_count": 3,
-      "cc_backlink_history": [
-        {
-          "release": "cc-main-2026-sep-oct-nov",
-          "source_domain_count": 3
-        },
-        {
-          "release": "cc-main-2026-aug-sep-oct",
-          "source_domain_count": 3
-        },
-        {
-          "release": "cc-main-2026-jul-aug-sep",
-          "source_domain_count": 2
-        },
-        {
-          "release": "cc-main-2026-jun-jul-aug",
-          "source_domain_count": 3
-        },
-        {
-          "release": "cc-main-2026-may-jun-jul",
-          "source_domain_count": 3
-        },
-        {
-          "release": "cc-main-2026-apr-may-jun",
-          "source_domain_count": 3
-        }
-      ],
-      "verdict": "Caution",
-      "wayback_unknown": null,
-      "wayback_unknown_attempts": null,
-      "snapshot_category": "empty",
-      "snapshot_classifier_version": "v3",
-      "phase2_reason": "possessive surname kitchen brand"
     },
     {
       "name": "clearwaterdrillinginc.com",
@@ -7988,8 +7860,8 @@
       "rdap_expiration": null,
       "availability_verified_at": "2026-12-11T10:23:06Z",
       "first_seen_date": "2026-12-11",
-      "last_validated_date": "2026-12-14",
-      "days_listed": 3,
+      "last_validated_date": "2026-12-15",
+      "days_listed": 4,
       "cc_source_domain_count": null,
       "cc_backlink_history": null,
       "verdict": "Caution",
@@ -8027,8 +7899,8 @@
       "rdap_expiration": null,
       "availability_verified_at": "2026-12-10T10:13:00Z",
       "first_seen_date": "2026-12-10",
-      "last_validated_date": "2026-12-14",
-      "days_listed": 4,
+      "last_validated_date": "2026-12-15",
+      "days_listed": 5,
       "cc_source_domain_count": 2,
       "cc_backlink_history": [
         {
@@ -8091,8 +7963,8 @@
       "rdap_expiration": null,
       "availability_verified_at": "2026-12-09T10:02:04Z",
       "first_seen_date": "2026-12-09",
-      "last_validated_date": "2026-12-14",
-      "days_listed": 5,
+      "last_validated_date": "2026-12-15",
+      "days_listed": 6,
       "cc_source_domain_count": null,
       "cc_backlink_history": null,
       "verdict": "Caution",
@@ -8130,8 +8002,8 @@
       "rdap_expiration": null,
       "availability_verified_at": "2026-12-06T10:07:11Z",
       "first_seen_date": "2026-12-06",
-      "last_validated_date": "2026-12-14",
-      "days_listed": 8,
+      "last_validated_date": "2026-12-15",
+      "days_listed": 9,
       "cc_source_domain_count": null,
       "cc_backlink_history": [
         {
@@ -8194,8 +8066,8 @@
       "rdap_expiration": null,
       "availability_verified_at": "2026-12-03T10:03:07Z",
       "first_seen_date": "2026-12-03",
-      "last_validated_date": "2026-12-14",
-      "days_listed": 11,
+      "last_validated_date": "2026-12-15",
+      "days_listed": 12,
       "cc_source_domain_count": 1,
       "cc_backlink_history": [
         {
@@ -8258,8 +8130,8 @@
       "rdap_expiration": null,
       "availability_verified_at": "2026-12-10T10:02:18Z",
       "first_seen_date": "2026-12-10",
-      "last_validated_date": "2026-12-14",
-      "days_listed": 4,
+      "last_validated_date": "2026-12-15",
+      "days_listed": 5,
       "cc_source_domain_count": null,
       "cc_backlink_history": null,
       "verdict": "Caution",
@@ -8268,6 +8140,70 @@
       "snapshot_category": "legitimate",
       "snapshot_classifier_version": "v3",
       "phase2_reason": "trust value, clear service, nonprofit tld"
+    },
+    {
+      "name": "peterskitchen.net",
+      "tld": "net",
+      "dropped_date": "2026-12-13",
+      "wayback_snapshots": 2351,
+      "wayback_last_snapshot": "2026-08-10",
+      "open_page_rank": 0.3,
+      "cert_history": null,
+      "previous_registrar": null,
+      "score": 38,
+      "registrars": [
+        {
+          "name": "Namecheap",
+          "url": "https://namecheap.pxf.io/WO655J?u=https%3A%2F%2Fwww.namecheap.com%2Fdomains%2Fregistration%2Fresults%2F%3Fdomain%3Dpeterskitchen.net"
+        },
+        {
+          "name": "NameSilo",
+          "url": "https://www.namesilo.com/domain/search-domains?query=peterskitchen.net&rid=36a0644du"
+        },
+        {
+          "name": "Dynadot",
+          "url": "https://www.dynadot.com/domain/search?domain=peterskitchen.net&rscreg=domainsifter"
+        }
+      ],
+      "rdap_status": [],
+      "rdap_expiration": null,
+      "availability_verified_at": "2026-12-14T10:04:50Z",
+      "first_seen_date": "2026-12-14",
+      "last_validated_date": "2026-12-15",
+      "days_listed": 1,
+      "cc_source_domain_count": 3,
+      "cc_backlink_history": [
+        {
+          "release": "cc-main-2026-sep-oct-nov",
+          "source_domain_count": 3
+        },
+        {
+          "release": "cc-main-2026-aug-sep-oct",
+          "source_domain_count": 3
+        },
+        {
+          "release": "cc-main-2026-jul-aug-sep",
+          "source_domain_count": 2
+        },
+        {
+          "release": "cc-main-2026-jun-jul-aug",
+          "source_domain_count": 3
+        },
+        {
+          "release": "cc-main-2026-may-jun-jul",
+          "source_domain_count": 3
+        },
+        {
+          "release": "cc-main-2026-apr-may-jun",
+          "source_domain_count": 3
+        }
+      ],
+      "verdict": "Caution",
+      "wayback_unknown": null,
+      "wayback_unknown_attempts": null,
+      "snapshot_category": "empty",
+      "snapshot_classifier_version": "v3",
+      "phase2_reason": "possessive surname kitchen brand"
     },
     {
       "name": "petersgeneralcontracting.net",
@@ -8297,8 +8233,8 @@
       "rdap_expiration": null,
       "availability_verified_at": "2026-12-06T10:08:58Z",
       "first_seen_date": "2026-12-06",
-      "last_validated_date": "2026-12-14",
-      "days_listed": 8,
+      "last_validated_date": "2026-12-15",
+      "days_listed": 9,
       "cc_source_domain_count": null,
       "cc_backlink_history": null,
       "verdict": "Caution",
@@ -8336,8 +8272,8 @@
       "rdap_expiration": null,
       "availability_verified_at": "2026-12-04T09:57:35Z",
       "first_seen_date": "2026-12-04",
-      "last_validated_date": "2026-12-14",
-      "days_listed": 10,
+      "last_validated_date": "2026-12-15",
+      "days_listed": 11,
       "cc_source_domain_count": null,
       "cc_backlink_history": null,
       "verdict": "Caution",
@@ -8346,70 +8282,6 @@
       "snapshot_category": "empty",
       "snapshot_classifier_version": "v3",
       "phase2_reason": "clear geographic compound, memorable"
-    },
-    {
-      "name": "greengracedesigns.store",
-      "tld": "store",
-      "dropped_date": "2026-12-13",
-      "wayback_snapshots": 17,
-      "wayback_last_snapshot": "2026-02-11",
-      "open_page_rank": 0.0,
-      "cert_history": true,
-      "previous_registrar": null,
-      "score": 37,
-      "registrars": [
-        {
-          "name": "Namecheap",
-          "url": "https://namecheap.pxf.io/WO655J?u=https%3A%2F%2Fwww.namecheap.com%2Fdomains%2Fregistration%2Fresults%2F%3Fdomain%3Dgreengracedesigns.store"
-        },
-        {
-          "name": "NameSilo",
-          "url": "https://www.namesilo.com/domain/search-domains?query=greengracedesigns.store&rid=36a0644du"
-        },
-        {
-          "name": "Dynadot",
-          "url": "https://www.dynadot.com/domain/search?domain=greengracedesigns.store&rscreg=domainsifter"
-        }
-      ],
-      "rdap_status": [],
-      "rdap_expiration": null,
-      "availability_verified_at": "2026-12-14T10:03:33Z",
-      "first_seen_date": "2026-12-14",
-      "last_validated_date": "2026-12-14",
-      "days_listed": 0,
-      "cc_source_domain_count": null,
-      "cc_backlink_history": [
-        {
-          "release": "cc-main-2026-sep-oct-nov",
-          "source_domain_count": null
-        },
-        {
-          "release": "cc-main-2026-aug-sep-oct",
-          "source_domain_count": null
-        },
-        {
-          "release": "cc-main-2026-jul-aug-sep",
-          "source_domain_count": null
-        },
-        {
-          "release": "cc-main-2026-jun-jul-aug",
-          "source_domain_count": null
-        },
-        {
-          "release": "cc-main-2026-may-jun-jul",
-          "source_domain_count": null
-        },
-        {
-          "release": "cc-main-2026-apr-may-jun",
-          "source_domain_count": 0
-        }
-      ],
-      "verdict": "Caution",
-      "wayback_unknown": null,
-      "wayback_unknown_attempts": null,
-      "snapshot_category": "parked",
-      "snapshot_classifier_version": "v3",
-      "phase2_reason": "eco friendly design store clear"
     },
     {
       "name": "contractorservicesseattle.com",
@@ -8439,8 +8311,8 @@
       "rdap_expiration": null,
       "availability_verified_at": "2026-12-10T10:31:55Z",
       "first_seen_date": "2026-12-10",
-      "last_validated_date": "2026-12-14",
-      "days_listed": 4,
+      "last_validated_date": "2026-12-15",
+      "days_listed": 5,
       "cc_source_domain_count": null,
       "cc_backlink_history": null,
       "verdict": "Caution",
@@ -8478,8 +8350,8 @@
       "rdap_expiration": null,
       "availability_verified_at": "2026-12-08T10:05:09Z",
       "first_seen_date": "2026-12-08",
-      "last_validated_date": "2026-12-14",
-      "days_listed": 6,
+      "last_validated_date": "2026-12-15",
+      "days_listed": 7,
       "cc_source_domain_count": null,
       "cc_backlink_history": null,
       "verdict": "Caution",
@@ -8517,8 +8389,8 @@
       "rdap_expiration": null,
       "availability_verified_at": "2026-12-07T10:49:57Z",
       "first_seen_date": "2026-12-07",
-      "last_validated_date": "2026-12-14",
-      "days_listed": 7,
+      "last_validated_date": "2026-12-15",
+      "days_listed": 8,
       "cc_source_domain_count": null,
       "cc_backlink_history": null,
       "verdict": "Caution",
@@ -8556,8 +8428,8 @@
       "rdap_expiration": null,
       "availability_verified_at": "2026-12-03T10:02:40Z",
       "first_seen_date": "2026-12-03",
-      "last_validated_date": "2026-12-14",
-      "days_listed": 11,
+      "last_validated_date": "2026-12-15",
+      "days_listed": 12,
       "cc_source_domain_count": null,
       "cc_backlink_history": null,
       "verdict": "Caution",
@@ -8595,8 +8467,8 @@
       "rdap_expiration": null,
       "availability_verified_at": "2026-12-01T10:01:36Z",
       "first_seen_date": "2026-12-01",
-      "last_validated_date": "2026-12-14",
-      "days_listed": 13,
+      "last_validated_date": "2026-12-15",
+      "days_listed": 14,
       "cc_source_domain_count": null,
       "cc_backlink_history": null,
       "verdict": "Caution",
@@ -8605,70 +8477,6 @@
       "snapshot_category": "legitimate",
       "snapshot_classifier_version": "v3",
       "phase2_reason": "clear service obvious meaning quick parse"
-    },
-    {
-      "name": "heritageheatingandsolar.com",
-      "tld": "com",
-      "dropped_date": "2026-11-28",
-      "wayback_snapshots": 519,
-      "wayback_last_snapshot": "2026-11-27",
-      "open_page_rank": 0.0,
-      "cert_history": null,
-      "previous_registrar": null,
-      "score": 37,
-      "registrars": [
-        {
-          "name": "Namecheap",
-          "url": "https://namecheap.pxf.io/WO655J?u=https%3A%2F%2Fwww.namecheap.com%2Fdomains%2Fregistration%2Fresults%2F%3Fdomain%3Dheritageheatingandsolar.com"
-        },
-        {
-          "name": "NameSilo",
-          "url": "https://www.namesilo.com/domain/search-domains?query=heritageheatingandsolar.com&rid=36a0644du"
-        },
-        {
-          "name": "Dynadot",
-          "url": "https://www.dynadot.com/domain/search?domain=heritageheatingandsolar.com&rscreg=domainsifter"
-        }
-      ],
-      "rdap_status": [],
-      "rdap_expiration": null,
-      "availability_verified_at": "2026-11-30T09:56:47Z",
-      "first_seen_date": "2026-11-30",
-      "last_validated_date": "2026-12-14",
-      "days_listed": 14,
-      "cc_source_domain_count": null,
-      "cc_backlink_history": [
-        {
-          "release": "cc-main-2026-sep-oct-nov",
-          "source_domain_count": null
-        },
-        {
-          "release": "cc-main-2026-aug-sep-oct",
-          "source_domain_count": null
-        },
-        {
-          "release": "cc-main-2026-jul-aug-sep",
-          "source_domain_count": null
-        },
-        {
-          "release": "cc-main-2026-jun-jul-aug",
-          "source_domain_count": null
-        },
-        {
-          "release": "cc-main-2026-may-jun-jul",
-          "source_domain_count": 1
-        },
-        {
-          "release": "cc-main-2026-apr-may-jun",
-          "source_domain_count": 1
-        }
-      ],
-      "verdict": "Caution",
-      "wayback_unknown": null,
-      "wayback_unknown_attempts": null,
-      "snapshot_category": "parked",
-      "snapshot_classifier_version": "v3",
-      "phase2_reason": "location-qualified energy service"
     },
     {
       "name": "alternativeconnections.org",
@@ -8698,8 +8506,8 @@
       "rdap_expiration": null,
       "availability_verified_at": "2026-12-12T09:58:02Z",
       "first_seen_date": "2026-12-12",
-      "last_validated_date": "2026-12-14",
-      "days_listed": 2,
+      "last_validated_date": "2026-12-15",
+      "days_listed": 3,
       "cc_source_domain_count": null,
       "cc_backlink_history": null,
       "verdict": "Caution",
@@ -8708,6 +8516,70 @@
       "snapshot_category": "empty",
       "snapshot_classifier_version": "v3",
       "phase2_reason": "distinctive community network brand"
+    },
+    {
+      "name": "greengracedesigns.store",
+      "tld": "store",
+      "dropped_date": "2026-12-13",
+      "wayback_snapshots": 17,
+      "wayback_last_snapshot": "2026-02-11",
+      "open_page_rank": 0.0,
+      "cert_history": true,
+      "previous_registrar": null,
+      "score": 37,
+      "registrars": [
+        {
+          "name": "Namecheap",
+          "url": "https://namecheap.pxf.io/WO655J?u=https%3A%2F%2Fwww.namecheap.com%2Fdomains%2Fregistration%2Fresults%2F%3Fdomain%3Dgreengracedesigns.store"
+        },
+        {
+          "name": "NameSilo",
+          "url": "https://www.namesilo.com/domain/search-domains?query=greengracedesigns.store&rid=36a0644du"
+        },
+        {
+          "name": "Dynadot",
+          "url": "https://www.dynadot.com/domain/search?domain=greengracedesigns.store&rscreg=domainsifter"
+        }
+      ],
+      "rdap_status": [],
+      "rdap_expiration": null,
+      "availability_verified_at": "2026-12-14T10:03:33Z",
+      "first_seen_date": "2026-12-14",
+      "last_validated_date": "2026-12-15",
+      "days_listed": 1,
+      "cc_source_domain_count": null,
+      "cc_backlink_history": [
+        {
+          "release": "cc-main-2026-sep-oct-nov",
+          "source_domain_count": null
+        },
+        {
+          "release": "cc-main-2026-aug-sep-oct",
+          "source_domain_count": null
+        },
+        {
+          "release": "cc-main-2026-jul-aug-sep",
+          "source_domain_count": null
+        },
+        {
+          "release": "cc-main-2026-jun-jul-aug",
+          "source_domain_count": null
+        },
+        {
+          "release": "cc-main-2026-may-jun-jul",
+          "source_domain_count": null
+        },
+        {
+          "release": "cc-main-2026-apr-may-jun",
+          "source_domain_count": 0
+        }
+      ],
+      "verdict": "Caution",
+      "wayback_unknown": null,
+      "wayback_unknown_attempts": null,
+      "snapshot_category": "parked",
+      "snapshot_classifier_version": "v3",
+      "phase2_reason": "eco friendly design store clear"
     },
     {
       "name": "greenearthsolar.net",
@@ -8737,8 +8609,8 @@
       "rdap_expiration": null,
       "availability_verified_at": "2026-12-10T10:10:08Z",
       "first_seen_date": "2026-12-10",
-      "last_validated_date": "2026-12-14",
-      "days_listed": 4,
+      "last_validated_date": "2026-12-15",
+      "days_listed": 5,
       "cc_source_domain_count": 3,
       "cc_backlink_history": [
         {
@@ -8774,6 +8646,109 @@
       "phase2_reason": "real words, renewable energy brand"
     },
     {
+      "name": "designmattersvt.com",
+      "tld": "com",
+      "dropped_date": "2026-12-15",
+      "wayback_snapshots": 1118,
+      "wayback_last_snapshot": "2026-07-01",
+      "open_page_rank": 0.23,
+      "cert_history": null,
+      "previous_registrar": null,
+      "score": 36,
+      "registrars": [
+        {
+          "name": "Namecheap",
+          "url": "https://namecheap.pxf.io/WO655J?u=https%3A%2F%2Fwww.namecheap.com%2Fdomains%2Fregistration%2Fresults%2F%3Fdomain%3Ddesignmattersvt.com"
+        },
+        {
+          "name": "NameSilo",
+          "url": "https://www.namesilo.com/domain/search-domains?query=designmattersvt.com&rid=36a0644du"
+        },
+        {
+          "name": "Dynadot",
+          "url": "https://www.dynadot.com/domain/search?domain=designmattersvt.com&rscreg=domainsifter"
+        }
+      ],
+      "rdap_status": [],
+      "rdap_expiration": null,
+      "availability_verified_at": "2026-12-15T10:24:00Z",
+      "first_seen_date": "2026-12-15",
+      "last_validated_date": "2026-12-15",
+      "days_listed": 0,
+      "cc_source_domain_count": 2,
+      "cc_backlink_history": [
+        {
+          "release": "cc-main-2026-sep-oct-nov",
+          "source_domain_count": 2
+        },
+        {
+          "release": "cc-main-2026-aug-sep-oct",
+          "source_domain_count": 2
+        },
+        {
+          "release": "cc-main-2026-jul-aug-sep",
+          "source_domain_count": 4
+        },
+        {
+          "release": "cc-main-2026-jun-jul-aug",
+          "source_domain_count": 4
+        },
+        {
+          "release": "cc-main-2026-may-jun-jul",
+          "source_domain_count": 4
+        },
+        {
+          "release": "cc-main-2026-apr-may-jun",
+          "source_domain_count": 1
+        }
+      ],
+      "verdict": "Caution",
+      "wayback_unknown": null,
+      "wayback_unknown_attempts": null,
+      "snapshot_category": "legitimate",
+      "snapshot_classifier_version": "v3",
+      "phase2_reason": "clear design studio vermont brand"
+    },
+    {
+      "name": "pilatesmovesonline.com",
+      "tld": "com",
+      "dropped_date": "2026-12-15",
+      "wayback_snapshots": 307,
+      "wayback_last_snapshot": "2016-05-27",
+      "open_page_rank": 0.0,
+      "cert_history": null,
+      "previous_registrar": null,
+      "score": 36,
+      "registrars": [
+        {
+          "name": "Namecheap",
+          "url": "https://namecheap.pxf.io/WO655J?u=https%3A%2F%2Fwww.namecheap.com%2Fdomains%2Fregistration%2Fresults%2F%3Fdomain%3Dpilatesmovesonline.com"
+        },
+        {
+          "name": "NameSilo",
+          "url": "https://www.namesilo.com/domain/search-domains?query=pilatesmovesonline.com&rid=36a0644du"
+        },
+        {
+          "name": "Dynadot",
+          "url": "https://www.dynadot.com/domain/search?domain=pilatesmovesonline.com&rscreg=domainsifter"
+        }
+      ],
+      "rdap_status": [],
+      "rdap_expiration": null,
+      "availability_verified_at": "2026-12-15T11:20:24Z",
+      "first_seen_date": "2026-12-15",
+      "last_validated_date": "2026-12-15",
+      "days_listed": 0,
+      "cc_source_domain_count": null,
+      "cc_backlink_history": null,
+      "verdict": "Caution",
+      "wayback_unknown": null,
+      "wayback_unknown_attempts": null,
+      "snapshot_category": "empty",
+      "snapshot_classifier_version": "v3",
+      "phase2_reason": "fitness brand, clear online service"
+    },
+    {
       "name": "danielselectricservice.com",
       "tld": "com",
       "dropped_date": "2026-12-14",
@@ -8801,8 +8776,8 @@
       "rdap_expiration": null,
       "availability_verified_at": "2026-12-14T10:45:52Z",
       "first_seen_date": "2026-12-14",
-      "last_validated_date": "2026-12-14",
-      "days_listed": 0,
+      "last_validated_date": "2026-12-15",
+      "days_listed": 1,
       "cc_source_domain_count": null,
       "cc_backlink_history": null,
       "verdict": "Caution",
@@ -8840,8 +8815,8 @@
       "rdap_expiration": null,
       "availability_verified_at": "2026-12-14T10:23:10Z",
       "first_seen_date": "2026-12-14",
-      "last_validated_date": "2026-12-14",
-      "days_listed": 0,
+      "last_validated_date": "2026-12-15",
+      "days_listed": 1,
       "cc_source_domain_count": 5,
       "cc_backlink_history": [
         {
@@ -8904,8 +8879,8 @@
       "rdap_expiration": null,
       "availability_verified_at": "2026-12-13T09:58:27Z",
       "first_seen_date": "2026-12-13",
-      "last_validated_date": "2026-12-14",
-      "days_listed": 1,
+      "last_validated_date": "2026-12-15",
+      "days_listed": 2,
       "cc_source_domain_count": null,
       "cc_backlink_history": null,
       "verdict": "Caution",
@@ -8943,8 +8918,8 @@
       "rdap_expiration": null,
       "availability_verified_at": "2026-12-09T10:16:26Z",
       "first_seen_date": "2026-12-09",
-      "last_validated_date": "2026-12-14",
-      "days_listed": 5,
+      "last_validated_date": "2026-12-15",
+      "days_listed": 6,
       "cc_source_domain_count": 3,
       "cc_backlink_history": [
         {
@@ -9007,8 +8982,8 @@
       "rdap_expiration": null,
       "availability_verified_at": "2026-12-07T10:00:20Z",
       "first_seen_date": "2026-12-07",
-      "last_validated_date": "2026-12-14",
-      "days_listed": 7,
+      "last_validated_date": "2026-12-15",
+      "days_listed": 8,
       "cc_source_domain_count": null,
       "cc_backlink_history": null,
       "verdict": "Caution",
@@ -9046,8 +9021,8 @@
       "rdap_expiration": null,
       "availability_verified_at": "2026-12-04T09:58:37Z",
       "first_seen_date": "2026-12-04",
-      "last_validated_date": "2026-12-14",
-      "days_listed": 10,
+      "last_validated_date": "2026-12-15",
+      "days_listed": 11,
       "cc_source_domain_count": 4,
       "cc_backlink_history": [
         {
@@ -9110,8 +9085,8 @@
       "rdap_expiration": null,
       "availability_verified_at": "2026-12-03T10:02:20Z",
       "first_seen_date": "2026-12-03",
-      "last_validated_date": "2026-12-14",
-      "days_listed": 11,
+      "last_validated_date": "2026-12-15",
+      "days_listed": 12,
       "cc_source_domain_count": null,
       "cc_backlink_history": null,
       "verdict": "Caution",
@@ -9149,8 +9124,8 @@
       "rdap_expiration": null,
       "availability_verified_at": "2026-12-03T10:02:33Z",
       "first_seen_date": "2026-12-03",
-      "last_validated_date": "2026-12-14",
-      "days_listed": 11,
+      "last_validated_date": "2026-12-15",
+      "days_listed": 12,
       "cc_source_domain_count": 2,
       "cc_backlink_history": [
         {
@@ -9213,8 +9188,8 @@
       "rdap_expiration": null,
       "availability_verified_at": "2026-12-03T10:05:37Z",
       "first_seen_date": "2026-12-03",
-      "last_validated_date": "2026-12-14",
-      "days_listed": 11,
+      "last_validated_date": "2026-12-15",
+      "days_listed": 12,
       "cc_source_domain_count": null,
       "cc_backlink_history": null,
       "verdict": "Caution",
@@ -9225,75 +9200,11 @@
       "phase2_reason": "branded street name, clear service"
     },
     {
-      "name": "allseasonslandscapecalifornia.com",
+      "name": "chicopoolbuilders.com",
       "tld": "com",
-      "dropped_date": "2026-11-29",
-      "wayback_snapshots": 264,
-      "wayback_last_snapshot": "2025-07-10",
-      "open_page_rank": 0.09,
-      "cert_history": true,
-      "previous_registrar": null,
-      "score": 36,
-      "registrars": [
-        {
-          "name": "Namecheap",
-          "url": "https://namecheap.pxf.io/WO655J?u=https%3A%2F%2Fwww.namecheap.com%2Fdomains%2Fregistration%2Fresults%2F%3Fdomain%3Dallseasonslandscapecalifornia.com"
-        },
-        {
-          "name": "NameSilo",
-          "url": "https://www.namesilo.com/domain/search-domains?query=allseasonslandscapecalifornia.com&rid=36a0644du"
-        },
-        {
-          "name": "Dynadot",
-          "url": "https://www.dynadot.com/domain/search?domain=allseasonslandscapecalifornia.com&rscreg=domainsifter"
-        }
-      ],
-      "rdap_status": [],
-      "rdap_expiration": null,
-      "availability_verified_at": "2026-11-30T09:58:35Z",
-      "first_seen_date": "2026-11-30",
-      "last_validated_date": "2026-12-14",
-      "days_listed": 14,
-      "cc_source_domain_count": 1,
-      "cc_backlink_history": [
-        {
-          "release": "cc-main-2026-sep-oct-nov",
-          "source_domain_count": 1
-        },
-        {
-          "release": "cc-main-2026-aug-sep-oct",
-          "source_domain_count": 1
-        },
-        {
-          "release": "cc-main-2026-jul-aug-sep",
-          "source_domain_count": null
-        },
-        {
-          "release": "cc-main-2026-jun-jul-aug",
-          "source_domain_count": null
-        },
-        {
-          "release": "cc-main-2026-may-jun-jul",
-          "source_domain_count": null
-        },
-        {
-          "release": "cc-main-2026-apr-may-jun",
-          "source_domain_count": 1
-        }
-      ],
-      "verdict": "Caution",
-      "wayback_unknown": null,
-      "wayback_unknown_attempts": null,
-      "snapshot_category": "parked",
-      "snapshot_classifier_version": "v3",
-      "phase2_reason": "service + place, serviceable"
-    },
-    {
-      "name": "theanimalhealthcenter.net",
-      "tld": "net",
-      "dropped_date": "2026-12-13",
-      "wayback_snapshots": 3032,
-      "wayback_last_snapshot": "2025-07-15",
+      "dropped_date": "2026-12-15",
+      "wayback_snapshots": 1478,
+      "wayback_last_snapshot": "2025-03-05",
       "open_page_rank": 0.09,
       "cert_history": null,
       "previous_registrar": null,
@@ -9301,36 +9212,36 @@
       "registrars": [
         {
           "name": "Namecheap",
-          "url": "https://namecheap.pxf.io/WO655J?u=https%3A%2F%2Fwww.namecheap.com%2Fdomains%2Fregistration%2Fresults%2F%3Fdomain%3Dtheanimalhealthcenter.net"
+          "url": "https://namecheap.pxf.io/WO655J?u=https%3A%2F%2Fwww.namecheap.com%2Fdomains%2Fregistration%2Fresults%2F%3Fdomain%3Dchicopoolbuilders.com"
         },
         {
           "name": "NameSilo",
-          "url": "https://www.namesilo.com/domain/search-domains?query=theanimalhealthcenter.net&rid=36a0644du"
+          "url": "https://www.namesilo.com/domain/search-domains?query=chicopoolbuilders.com&rid=36a0644du"
         },
         {
           "name": "Dynadot",
-          "url": "https://www.dynadot.com/domain/search?domain=theanimalhealthcenter.net&rscreg=domainsifter"
+          "url": "https://www.dynadot.com/domain/search?domain=chicopoolbuilders.com&rscreg=domainsifter"
         }
       ],
       "rdap_status": [],
       "rdap_expiration": null,
-      "availability_verified_at": "2026-12-14T10:05:01Z",
-      "first_seen_date": "2026-12-14",
-      "last_validated_date": "2026-12-14",
+      "availability_verified_at": "2026-12-15T11:12:04Z",
+      "first_seen_date": "2026-12-15",
+      "last_validated_date": "2026-12-15",
       "days_listed": 0,
-      "cc_source_domain_count": 4,
+      "cc_source_domain_count": 2,
       "cc_backlink_history": [
         {
           "release": "cc-main-2026-sep-oct-nov",
-          "source_domain_count": 4
+          "source_domain_count": 2
         },
         {
           "release": "cc-main-2026-aug-sep-oct",
-          "source_domain_count": 5
+          "source_domain_count": 2
         },
         {
           "release": "cc-main-2026-jul-aug-sep",
-          "source_domain_count": 6
+          "source_domain_count": 2
         },
         {
           "release": "cc-main-2026-jun-jul-aug",
@@ -9338,19 +9249,58 @@
         },
         {
           "release": "cc-main-2026-may-jun-jul",
-          "source_domain_count": 7
+          "source_domain_count": 4
         },
         {
           "release": "cc-main-2026-apr-may-jun",
-          "source_domain_count": 8
+          "source_domain_count": 4
         }
       ],
       "verdict": "Caution",
       "wayback_unknown": null,
       "wayback_unknown_attempts": null,
-      "snapshot_category": "legitimate",
+      "snapshot_category": "parked",
       "snapshot_classifier_version": "v3",
-      "phase2_reason": "veterinary clinic net name clear"
+      "phase2_reason": "location abbreviation, service clear"
+    },
+    {
+      "name": "cleaningaboveandbeyond.com",
+      "tld": "com",
+      "dropped_date": "2026-12-15",
+      "wayback_snapshots": 318,
+      "wayback_last_snapshot": "2024-09-07",
+      "open_page_rank": 0.0,
+      "cert_history": null,
+      "previous_registrar": null,
+      "score": 35,
+      "registrars": [
+        {
+          "name": "Namecheap",
+          "url": "https://namecheap.pxf.io/WO655J?u=https%3A%2F%2Fwww.namecheap.com%2Fdomains%2Fregistration%2Fresults%2F%3Fdomain%3Dcleaningaboveandbeyond.com"
+        },
+        {
+          "name": "NameSilo",
+          "url": "https://www.namesilo.com/domain/search-domains?query=cleaningaboveandbeyond.com&rid=36a0644du"
+        },
+        {
+          "name": "Dynadot",
+          "url": "https://www.dynadot.com/domain/search?domain=cleaningaboveandbeyond.com&rscreg=domainsifter"
+        }
+      ],
+      "rdap_status": [],
+      "rdap_expiration": null,
+      "availability_verified_at": "2026-12-15T11:12:14Z",
+      "first_seen_date": "2026-12-15",
+      "last_validated_date": "2026-12-15",
+      "days_listed": 0,
+      "cc_source_domain_count": null,
+      "cc_backlink_history": null,
+      "verdict": "Caution",
+      "wayback_unknown": null,
+      "wayback_unknown_attempts": null,
+      "snapshot_category": "parked",
+      "snapshot_classifier_version": "v3",
+      "phase2_reason": "recognizable phrase, service niche"
     },
     {
       "name": "gentlebusinessbundle.com",
@@ -9380,8 +9330,8 @@
       "rdap_expiration": null,
       "availability_verified_at": "2026-12-03T10:03:21Z",
       "first_seen_date": "2026-12-03",
-      "last_validated_date": "2026-12-14",
-      "days_listed": 11,
+      "last_validated_date": "2026-12-15",
+      "days_listed": 12,
       "cc_source_domain_count": 2,
       "cc_backlink_history": [
         {
@@ -9444,8 +9394,8 @@
       "rdap_expiration": null,
       "availability_verified_at": "2026-12-02T10:04:13Z",
       "first_seen_date": "2026-12-02",
-      "last_validated_date": "2026-12-14",
-      "days_listed": 12,
+      "last_validated_date": "2026-12-15",
+      "days_listed": 13,
       "cc_source_domain_count": null,
       "cc_backlink_history": null,
       "verdict": "Caution",
@@ -9483,8 +9433,8 @@
       "rdap_expiration": null,
       "availability_verified_at": "2026-12-08T10:04:11Z",
       "first_seen_date": "2026-12-08",
-      "last_validated_date": "2026-12-14",
-      "days_listed": 6,
+      "last_validated_date": "2026-12-15",
+      "days_listed": 7,
       "cc_source_domain_count": null,
       "cc_backlink_history": null,
       "verdict": "Caution",
@@ -9522,8 +9472,8 @@
       "rdap_expiration": null,
       "availability_verified_at": "2026-12-06T10:06:34Z",
       "first_seen_date": "2026-12-06",
-      "last_validated_date": "2026-12-14",
-      "days_listed": 8,
+      "last_validated_date": "2026-12-15",
+      "days_listed": 9,
       "cc_source_domain_count": 1,
       "cc_backlink_history": [
         {
@@ -9559,6 +9509,70 @@
       "phase2_reason": "generic but clear nonprofit pattern"
     },
     {
+      "name": "theanimalhealthcenter.net",
+      "tld": "net",
+      "dropped_date": "2026-12-13",
+      "wayback_snapshots": 3032,
+      "wayback_last_snapshot": "2025-07-15",
+      "open_page_rank": 0.09,
+      "cert_history": null,
+      "previous_registrar": null,
+      "score": 35,
+      "registrars": [
+        {
+          "name": "Namecheap",
+          "url": "https://namecheap.pxf.io/WO655J?u=https%3A%2F%2Fwww.namecheap.com%2Fdomains%2Fregistration%2Fresults%2F%3Fdomain%3Dtheanimalhealthcenter.net"
+        },
+        {
+          "name": "NameSilo",
+          "url": "https://www.namesilo.com/domain/search-domains?query=theanimalhealthcenter.net&rid=36a0644du"
+        },
+        {
+          "name": "Dynadot",
+          "url": "https://www.dynadot.com/domain/search?domain=theanimalhealthcenter.net&rscreg=domainsifter"
+        }
+      ],
+      "rdap_status": [],
+      "rdap_expiration": null,
+      "availability_verified_at": "2026-12-14T10:05:01Z",
+      "first_seen_date": "2026-12-14",
+      "last_validated_date": "2026-12-15",
+      "days_listed": 1,
+      "cc_source_domain_count": 4,
+      "cc_backlink_history": [
+        {
+          "release": "cc-main-2026-sep-oct-nov",
+          "source_domain_count": 4
+        },
+        {
+          "release": "cc-main-2026-aug-sep-oct",
+          "source_domain_count": 5
+        },
+        {
+          "release": "cc-main-2026-jul-aug-sep",
+          "source_domain_count": 6
+        },
+        {
+          "release": "cc-main-2026-jun-jul-aug",
+          "source_domain_count": 4
+        },
+        {
+          "release": "cc-main-2026-may-jun-jul",
+          "source_domain_count": 7
+        },
+        {
+          "release": "cc-main-2026-apr-may-jun",
+          "source_domain_count": 8
+        }
+      ],
+      "verdict": "Caution",
+      "wayback_unknown": null,
+      "wayback_unknown_attempts": null,
+      "snapshot_category": "legitimate",
+      "snapshot_classifier_version": "v3",
+      "phase2_reason": "veterinary clinic net name clear"
+    },
+    {
       "name": "datascienceuniversity.net",
       "tld": "net",
       "dropped_date": "2026-12-06",
@@ -9586,8 +9600,8 @@
       "rdap_expiration": null,
       "availability_verified_at": "2026-12-08T10:04:32Z",
       "first_seen_date": "2026-12-08",
-      "last_validated_date": "2026-12-14",
-      "days_listed": 6,
+      "last_validated_date": "2026-12-15",
+      "days_listed": 7,
       "cc_source_domain_count": 0,
       "cc_backlink_history": [
         {
@@ -9650,8 +9664,8 @@
       "rdap_expiration": null,
       "availability_verified_at": "2026-12-02T10:04:04Z",
       "first_seen_date": "2026-12-02",
-      "last_validated_date": "2026-12-14",
-      "days_listed": 12,
+      "last_validated_date": "2026-12-15",
+      "days_listed": 13,
       "cc_source_domain_count": null,
       "cc_backlink_history": [
         {
@@ -9687,6 +9701,45 @@
       "phase2_reason": "clear beauty salon concept"
     },
     {
+      "name": "attic-cleaningservice.com",
+      "tld": "com",
+      "dropped_date": "2026-12-15",
+      "wayback_snapshots": 12,
+      "wayback_last_snapshot": "2025-07-10",
+      "open_page_rank": 0.0,
+      "cert_history": true,
+      "previous_registrar": null,
+      "score": 34,
+      "registrars": [
+        {
+          "name": "Namecheap",
+          "url": "https://namecheap.pxf.io/WO655J?u=https%3A%2F%2Fwww.namecheap.com%2Fdomains%2Fregistration%2Fresults%2F%3Fdomain%3Dattic-cleaningservice.com"
+        },
+        {
+          "name": "NameSilo",
+          "url": "https://www.namesilo.com/domain/search-domains?query=attic-cleaningservice.com&rid=36a0644du"
+        },
+        {
+          "name": "Dynadot",
+          "url": "https://www.dynadot.com/domain/search?domain=attic-cleaningservice.com&rscreg=domainsifter"
+        }
+      ],
+      "rdap_status": [],
+      "rdap_expiration": null,
+      "availability_verified_at": "2026-12-15T10:14:49Z",
+      "first_seen_date": "2026-12-15",
+      "last_validated_date": "2026-12-15",
+      "days_listed": 0,
+      "cc_source_domain_count": null,
+      "cc_backlink_history": null,
+      "verdict": "Caution",
+      "wayback_unknown": null,
+      "wayback_unknown_attempts": null,
+      "snapshot_category": "empty",
+      "snapshot_classifier_version": "v3",
+      "phase2_reason": "home services niche clear"
+    },
+    {
       "name": "imaginativeinkstudio.com",
       "tld": "com",
       "dropped_date": "2026-12-10",
@@ -9714,8 +9767,8 @@
       "rdap_expiration": null,
       "availability_verified_at": "2026-12-11T10:02:29Z",
       "first_seen_date": "2026-12-11",
-      "last_validated_date": "2026-12-14",
-      "days_listed": 3,
+      "last_validated_date": "2026-12-15",
+      "days_listed": 4,
       "cc_source_domain_count": null,
       "cc_backlink_history": null,
       "verdict": "Caution",
@@ -9753,8 +9806,8 @@
       "rdap_expiration": null,
       "availability_verified_at": "2026-12-09T10:25:23Z",
       "first_seen_date": "2026-12-09",
-      "last_validated_date": "2026-12-14",
-      "days_listed": 5,
+      "last_validated_date": "2026-12-15",
+      "days_listed": 6,
       "cc_source_domain_count": null,
       "cc_backlink_history": null,
       "verdict": "Caution",
@@ -9792,8 +9845,8 @@
       "rdap_expiration": null,
       "availability_verified_at": "2026-12-07T10:02:34Z",
       "first_seen_date": "2026-12-07",
-      "last_validated_date": "2026-12-14",
-      "days_listed": 7,
+      "last_validated_date": "2026-12-15",
+      "days_listed": 8,
       "cc_source_domain_count": null,
       "cc_backlink_history": null,
       "verdict": "Caution",
@@ -9831,8 +9884,8 @@
       "rdap_expiration": null,
       "availability_verified_at": "2026-12-04T10:01:31Z",
       "first_seen_date": "2026-12-04",
-      "last_validated_date": "2026-12-14",
-      "days_listed": 10,
+      "last_validated_date": "2026-12-15",
+      "days_listed": 11,
       "cc_source_domain_count": null,
       "cc_backlink_history": null,
       "verdict": "Caution",
@@ -9870,8 +9923,8 @@
       "rdap_expiration": null,
       "availability_verified_at": "2026-12-04T09:58:47Z",
       "first_seen_date": "2026-12-04",
-      "last_validated_date": "2026-12-14",
-      "days_listed": 10,
+      "last_validated_date": "2026-12-15",
+      "days_listed": 11,
       "cc_source_domain_count": null,
       "cc_backlink_history": null,
       "verdict": "Caution",
@@ -9909,8 +9962,8 @@
       "rdap_expiration": null,
       "availability_verified_at": "2026-12-02T10:04:27Z",
       "first_seen_date": "2026-12-02",
-      "last_validated_date": "2026-12-14",
-      "days_listed": 12,
+      "last_validated_date": "2026-12-15",
+      "days_listed": 13,
       "cc_source_domain_count": 4,
       "cc_backlink_history": [
         {
@@ -9973,8 +10026,8 @@
       "rdap_expiration": null,
       "availability_verified_at": "2026-12-01T10:00:00Z",
       "first_seen_date": "2026-12-01",
-      "last_validated_date": "2026-12-14",
-      "days_listed": 13,
+      "last_validated_date": "2026-12-15",
+      "days_listed": 14,
       "cc_source_domain_count": 1,
       "cc_backlink_history": [
         {
@@ -10037,8 +10090,8 @@
       "rdap_expiration": null,
       "availability_verified_at": "2026-12-10T10:03:35Z",
       "first_seen_date": "2026-12-10",
-      "last_validated_date": "2026-12-14",
-      "days_listed": 4,
+      "last_validated_date": "2026-12-15",
+      "days_listed": 5,
       "cc_source_domain_count": 1,
       "cc_backlink_history": [
         {
@@ -10101,8 +10154,8 @@
       "rdap_expiration": null,
       "availability_verified_at": "2026-12-06T10:06:59Z",
       "first_seen_date": "2026-12-06",
-      "last_validated_date": "2026-12-14",
-      "days_listed": 8,
+      "last_validated_date": "2026-12-15",
+      "days_listed": 9,
       "cc_source_domain_count": null,
       "cc_backlink_history": null,
       "verdict": "Caution",
@@ -10140,8 +10193,8 @@
       "rdap_expiration": null,
       "availability_verified_at": "2026-12-05T09:45:04Z",
       "first_seen_date": "2026-12-05",
-      "last_validated_date": "2026-12-14",
-      "days_listed": 9,
+      "last_validated_date": "2026-12-15",
+      "days_listed": 10,
       "cc_source_domain_count": 1,
       "cc_backlink_history": [
         {
@@ -10177,6 +10230,109 @@
       "phase2_reason": "home care service"
     },
     {
+      "name": "cleanhealthnutrition.com",
+      "tld": "com",
+      "dropped_date": "2026-12-15",
+      "wayback_snapshots": 1495,
+      "wayback_last_snapshot": "2026-12-10",
+      "open_page_rank": 0.09,
+      "cert_history": null,
+      "previous_registrar": null,
+      "score": 33,
+      "registrars": [
+        {
+          "name": "Namecheap",
+          "url": "https://namecheap.pxf.io/WO655J?u=https%3A%2F%2Fwww.namecheap.com%2Fdomains%2Fregistration%2Fresults%2F%3Fdomain%3Dcleanhealthnutrition.com"
+        },
+        {
+          "name": "NameSilo",
+          "url": "https://www.namesilo.com/domain/search-domains?query=cleanhealthnutrition.com&rid=36a0644du"
+        },
+        {
+          "name": "Dynadot",
+          "url": "https://www.dynadot.com/domain/search?domain=cleanhealthnutrition.com&rscreg=domainsifter"
+        }
+      ],
+      "rdap_status": [],
+      "rdap_expiration": null,
+      "availability_verified_at": "2026-12-15T11:45:49Z",
+      "first_seen_date": "2026-12-15",
+      "last_validated_date": "2026-12-15",
+      "days_listed": 0,
+      "cc_source_domain_count": 1,
+      "cc_backlink_history": [
+        {
+          "release": "cc-main-2026-sep-oct-nov",
+          "source_domain_count": 1
+        },
+        {
+          "release": "cc-main-2026-aug-sep-oct",
+          "source_domain_count": 1
+        },
+        {
+          "release": "cc-main-2026-jul-aug-sep",
+          "source_domain_count": 1
+        },
+        {
+          "release": "cc-main-2026-jun-jul-aug",
+          "source_domain_count": 5
+        },
+        {
+          "release": "cc-main-2026-may-jun-jul",
+          "source_domain_count": 6
+        },
+        {
+          "release": "cc-main-2026-apr-may-jun",
+          "source_domain_count": 6
+        }
+      ],
+      "verdict": "Caution",
+      "wayback_unknown": null,
+      "wayback_unknown_attempts": null,
+      "snapshot_category": "empty",
+      "snapshot_classifier_version": "v3",
+      "phase2_reason": "wellness vertical compound"
+    },
+    {
+      "name": "takeachancefarms.com",
+      "tld": "com",
+      "dropped_date": "2026-12-15",
+      "wayback_snapshots": 147,
+      "wayback_last_snapshot": "2026-02-17",
+      "open_page_rank": 0.0,
+      "cert_history": null,
+      "previous_registrar": null,
+      "score": 33,
+      "registrars": [
+        {
+          "name": "Namecheap",
+          "url": "https://namecheap.pxf.io/WO655J?u=https%3A%2F%2Fwww.namecheap.com%2Fdomains%2Fregistration%2Fresults%2F%3Fdomain%3Dtakeachancefarms.com"
+        },
+        {
+          "name": "NameSilo",
+          "url": "https://www.namesilo.com/domain/search-domains?query=takeachancefarms.com&rid=36a0644du"
+        },
+        {
+          "name": "Dynadot",
+          "url": "https://www.dynadot.com/domain/search?domain=takeachancefarms.com&rscreg=domainsifter"
+        }
+      ],
+      "rdap_status": [],
+      "rdap_expiration": null,
+      "availability_verified_at": "2026-12-15T10:58:50Z",
+      "first_seen_date": "2026-12-15",
+      "last_validated_date": "2026-12-15",
+      "days_listed": 0,
+      "cc_source_domain_count": null,
+      "cc_backlink_history": null,
+      "verdict": "Caution",
+      "wayback_unknown": null,
+      "wayback_unknown_attempts": null,
+      "snapshot_category": "parked",
+      "snapshot_classifier_version": "v3",
+      "phase2_reason": "agricultural aspirational, memorable"
+    },
+    {
       "name": "anchorstoneandstucco.com",
       "tld": "com",
       "dropped_date": "2026-12-08",
@@ -10204,8 +10360,8 @@
       "rdap_expiration": null,
       "availability_verified_at": "2026-12-10T10:02:22Z",
       "first_seen_date": "2026-12-10",
-      "last_validated_date": "2026-12-14",
-      "days_listed": 4,
+      "last_validated_date": "2026-12-15",
+      "days_listed": 5,
       "cc_source_domain_count": 1,
       "cc_backlink_history": [
         {
@@ -10268,8 +10424,8 @@
       "rdap_expiration": null,
       "availability_verified_at": "2026-12-09T10:02:47Z",
       "first_seen_date": "2026-12-09",
-      "last_validated_date": "2026-12-14",
-      "days_listed": 5,
+      "last_validated_date": "2026-12-15",
+      "days_listed": 6,
       "cc_source_domain_count": 1,
       "cc_backlink_history": [
         {
@@ -10332,8 +10488,8 @@
       "rdap_expiration": null,
       "availability_verified_at": "2026-12-09T10:02:51Z",
       "first_seen_date": "2026-12-09",
-      "last_validated_date": "2026-12-14",
-      "days_listed": 5,
+      "last_validated_date": "2026-12-15",
+      "days_listed": 6,
       "cc_source_domain_count": 1,
       "cc_backlink_history": [
         {
@@ -10396,8 +10552,8 @@
       "rdap_expiration": null,
       "availability_verified_at": "2026-12-06T10:07:53Z",
       "first_seen_date": "2026-12-06",
-      "last_validated_date": "2026-12-14",
-      "days_listed": 8,
+      "last_validated_date": "2026-12-15",
+      "days_listed": 9,
       "cc_source_domain_count": null,
       "cc_backlink_history": null,
       "verdict": "Caution",
@@ -10435,8 +10591,8 @@
       "rdap_expiration": null,
       "availability_verified_at": "2026-12-05T09:46:15Z",
       "first_seen_date": "2026-12-05",
-      "last_validated_date": "2026-12-14",
-      "days_listed": 9,
+      "last_validated_date": "2026-12-15",
+      "days_listed": 10,
       "cc_source_domain_count": null,
       "cc_backlink_history": null,
       "verdict": "Caution",
@@ -10474,8 +10630,8 @@
       "rdap_expiration": null,
       "availability_verified_at": "2026-12-04T09:58:20Z",
       "first_seen_date": "2026-12-04",
-      "last_validated_date": "2026-12-14",
-      "days_listed": 10,
+      "last_validated_date": "2026-12-15",
+      "days_listed": 11,
       "cc_source_domain_count": 2,
       "cc_backlink_history": [
         {
@@ -10511,70 +10667,6 @@
       "phase2_reason": "industrial fabrication, B2B branded"
     },
     {
-      "name": "marthasvintageattic.com",
-      "tld": "com",
-      "dropped_date": "2026-11-27",
-      "wayback_snapshots": 18611,
-      "wayback_last_snapshot": "2021-08-01",
-      "open_page_rank": 0.0,
-      "cert_history": null,
-      "previous_registrar": null,
-      "score": 33,
-      "registrars": [
-        {
-          "name": "Namecheap",
-          "url": "https://namecheap.pxf.io/WO655J?u=https%3A%2F%2Fwww.namecheap.com%2Fdomains%2Fregistration%2Fresults%2F%3Fdomain%3Dmarthasvintageattic.com"
-        },
-        {
-          "name": "NameSilo",
-          "url": "https://www.namesilo.com/domain/search-domains?query=marthasvintageattic.com&rid=36a0644du"
-        },
-        {
-          "name": "Dynadot",
-          "url": "https://www.dynadot.com/domain/search?domain=marthasvintageattic.com&rscreg=domainsifter"
-        }
-      ],
-      "rdap_status": [],
-      "rdap_expiration": null,
-      "availability_verified_at": "2026-11-30T09:56:08Z",
-      "first_seen_date": "2026-11-30",
-      "last_validated_date": "2026-12-14",
-      "days_listed": 14,
-      "cc_source_domain_count": 1,
-      "cc_backlink_history": [
-        {
-          "release": "cc-main-2026-sep-oct-nov",
-          "source_domain_count": 1
-        },
-        {
-          "release": "cc-main-2026-aug-sep-oct",
-          "source_domain_count": null
-        },
-        {
-          "release": "cc-main-2026-jul-aug-sep",
-          "source_domain_count": null
-        },
-        {
-          "release": "cc-main-2026-jun-jul-aug",
-          "source_domain_count": null
-        },
-        {
-          "release": "cc-main-2026-may-jun-jul",
-          "source_domain_count": null
-        },
-        {
-          "release": "cc-main-2026-apr-may-jun",
-          "source_domain_count": null
-        }
-      ],
-      "verdict": "Caution",
-      "wayback_unknown": null,
-      "wayback_unknown_attempts": null,
-      "snapshot_category": "legitimate",
-      "snapshot_classifier_version": "v3",
-      "phase2_reason": "antique retail, martha's vintage clear"
-    },
-    {
       "name": "brighterchoicems.org",
       "tld": "org",
       "dropped_date": "2026-12-08",
@@ -10602,8 +10694,8 @@
       "rdap_expiration": null,
       "availability_verified_at": "2026-12-10T10:02:20Z",
       "first_seen_date": "2026-12-10",
-      "last_validated_date": "2026-12-14",
-      "days_listed": 4,
+      "last_validated_date": "2026-12-15",
+      "days_listed": 5,
       "cc_source_domain_count": 1,
       "cc_backlink_history": [
         {
@@ -10666,8 +10758,8 @@
       "rdap_expiration": null,
       "availability_verified_at": "2026-12-10T10:02:31Z",
       "first_seen_date": "2026-12-10",
-      "last_validated_date": "2026-12-14",
-      "days_listed": 4,
+      "last_validated_date": "2026-12-15",
+      "days_listed": 5,
       "cc_source_domain_count": null,
       "cc_backlink_history": null,
       "verdict": "Caution",
@@ -10676,70 +10768,6 @@
       "snapshot_category": "parked",
       "snapshot_classifier_version": "v3",
       "phase2_reason": "dental emergency local clear"
-    },
-    {
-      "name": "rivierarealty.net",
-      "tld": "net",
-      "dropped_date": "2026-12-13",
-      "wayback_snapshots": 12627,
-      "wayback_last_snapshot": "2026-08-05",
-      "open_page_rank": 0.2,
-      "cert_history": false,
-      "previous_registrar": null,
-      "score": 32,
-      "registrars": [
-        {
-          "name": "Namecheap",
-          "url": "https://namecheap.pxf.io/WO655J?u=https%3A%2F%2Fwww.namecheap.com%2Fdomains%2Fregistration%2Fresults%2F%3Fdomain%3Drivierarealty.net"
-        },
-        {
-          "name": "NameSilo",
-          "url": "https://www.namesilo.com/domain/search-domains?query=rivierarealty.net&rid=36a0644du"
-        },
-        {
-          "name": "Dynadot",
-          "url": "https://www.dynadot.com/domain/search?domain=rivierarealty.net&rscreg=domainsifter"
-        }
-      ],
-      "rdap_status": [],
-      "rdap_expiration": null,
-      "availability_verified_at": "2026-12-14T10:04:58Z",
-      "first_seen_date": "2026-12-14",
-      "last_validated_date": "2026-12-14",
-      "days_listed": 0,
-      "cc_source_domain_count": 4,
-      "cc_backlink_history": [
-        {
-          "release": "cc-main-2026-sep-oct-nov",
-          "source_domain_count": 4
-        },
-        {
-          "release": "cc-main-2026-aug-sep-oct",
-          "source_domain_count": 4
-        },
-        {
-          "release": "cc-main-2026-jul-aug-sep",
-          "source_domain_count": 5
-        },
-        {
-          "release": "cc-main-2026-jun-jul-aug",
-          "source_domain_count": 4
-        },
-        {
-          "release": "cc-main-2026-may-jun-jul",
-          "source_domain_count": 4
-        },
-        {
-          "release": "cc-main-2026-apr-may-jun",
-          "source_domain_count": 3
-        }
-      ],
-      "verdict": "Caution",
-      "wayback_unknown": null,
-      "wayback_unknown_attempts": null,
-      "snapshot_category": "legitimate",
-      "snapshot_classifier_version": "v3",
-      "phase2_reason": "riviera realty real estate"
     },
     {
       "name": "sacredearthdesign.com",
@@ -10769,8 +10797,8 @@
       "rdap_expiration": null,
       "availability_verified_at": "2026-12-12T11:34:23Z",
       "first_seen_date": "2026-12-12",
-      "last_validated_date": "2026-12-14",
-      "days_listed": 2,
+      "last_validated_date": "2026-12-15",
+      "days_listed": 3,
       "cc_source_domain_count": 0,
       "cc_backlink_history": [
         {
@@ -10806,6 +10834,70 @@
       "phase2_reason": "design studio poetic clear"
     },
     {
+      "name": "rivierarealty.net",
+      "tld": "net",
+      "dropped_date": "2026-12-13",
+      "wayback_snapshots": 12627,
+      "wayback_last_snapshot": "2026-08-05",
+      "open_page_rank": 0.2,
+      "cert_history": false,
+      "previous_registrar": null,
+      "score": 32,
+      "registrars": [
+        {
+          "name": "Namecheap",
+          "url": "https://namecheap.pxf.io/WO655J?u=https%3A%2F%2Fwww.namecheap.com%2Fdomains%2Fregistration%2Fresults%2F%3Fdomain%3Drivierarealty.net"
+        },
+        {
+          "name": "NameSilo",
+          "url": "https://www.namesilo.com/domain/search-domains?query=rivierarealty.net&rid=36a0644du"
+        },
+        {
+          "name": "Dynadot",
+          "url": "https://www.dynadot.com/domain/search?domain=rivierarealty.net&rscreg=domainsifter"
+        }
+      ],
+      "rdap_status": [],
+      "rdap_expiration": null,
+      "availability_verified_at": "2026-12-14T10:04:58Z",
+      "first_seen_date": "2026-12-14",
+      "last_validated_date": "2026-12-15",
+      "days_listed": 1,
+      "cc_source_domain_count": 4,
+      "cc_backlink_history": [
+        {
+          "release": "cc-main-2026-sep-oct-nov",
+          "source_domain_count": 4
+        },
+        {
+          "release": "cc-main-2026-aug-sep-oct",
+          "source_domain_count": 4
+        },
+        {
+          "release": "cc-main-2026-jul-aug-sep",
+          "source_domain_count": 5
+        },
+        {
+          "release": "cc-main-2026-jun-jul-aug",
+          "source_domain_count": 4
+        },
+        {
+          "release": "cc-main-2026-may-jun-jul",
+          "source_domain_count": 4
+        },
+        {
+          "release": "cc-main-2026-apr-may-jun",
+          "source_domain_count": 3
+        }
+      ],
+      "verdict": "Caution",
+      "wayback_unknown": null,
+      "wayback_unknown_attempts": null,
+      "snapshot_category": "legitimate",
+      "snapshot_classifier_version": "v3",
+      "phase2_reason": "riviera realty real estate"
+    },
+    {
       "name": "genesis-finance.net",
       "tld": "net",
       "dropped_date": "2026-12-10",
@@ -10833,8 +10925,8 @@
       "rdap_expiration": null,
       "availability_verified_at": "2026-12-10T11:32:31Z",
       "first_seen_date": "2026-12-10",
-      "last_validated_date": "2026-12-14",
-      "days_listed": 4,
+      "last_validated_date": "2026-12-15",
+      "days_listed": 5,
       "cc_source_domain_count": 0,
       "cc_backlink_history": [
         {
@@ -10897,8 +10989,8 @@
       "rdap_expiration": null,
       "availability_verified_at": "2026-12-09T11:02:42Z",
       "first_seen_date": "2026-12-09",
-      "last_validated_date": "2026-12-14",
-      "days_listed": 5,
+      "last_validated_date": "2026-12-15",
+      "days_listed": 6,
       "cc_source_domain_count": 0,
       "cc_backlink_history": [
         {
@@ -10961,8 +11053,8 @@
       "rdap_expiration": null,
       "availability_verified_at": "2026-12-08T10:04:25Z",
       "first_seen_date": "2026-12-08",
-      "last_validated_date": "2026-12-14",
-      "days_listed": 6,
+      "last_validated_date": "2026-12-15",
+      "days_listed": 7,
       "cc_source_domain_count": null,
       "cc_backlink_history": [
         {
@@ -11025,8 +11117,8 @@
       "rdap_expiration": null,
       "availability_verified_at": "2026-12-03T10:04:12Z",
       "first_seen_date": "2026-12-03",
-      "last_validated_date": "2026-12-14",
-      "days_listed": 11,
+      "last_validated_date": "2026-12-15",
+      "days_listed": 12,
       "cc_source_domain_count": null,
       "cc_backlink_history": null,
       "verdict": "Caution",
@@ -11064,8 +11156,8 @@
       "rdap_expiration": null,
       "availability_verified_at": "2026-12-01T10:01:52Z",
       "first_seen_date": "2026-12-01",
-      "last_validated_date": "2026-12-14",
-      "days_listed": 13,
+      "last_validated_date": "2026-12-15",
+      "days_listed": 14,
       "cc_source_domain_count": null,
       "cc_backlink_history": null,
       "verdict": "Caution",
@@ -11074,6 +11166,45 @@
       "snapshot_category": "parked",
       "snapshot_classifier_version": "v3",
       "phase2_reason": "clear focus, science brand"
+    },
+    {
+      "name": "advancedmanufacturinginc.com",
+      "tld": "com",
+      "dropped_date": "2026-12-15",
+      "wayback_snapshots": 161,
+      "wayback_last_snapshot": "2026-12-10",
+      "open_page_rank": 0.0,
+      "cert_history": null,
+      "previous_registrar": null,
+      "score": 30,
+      "registrars": [
+        {
+          "name": "Namecheap",
+          "url": "https://namecheap.pxf.io/WO655J?u=https%3A%2F%2Fwww.namecheap.com%2Fdomains%2Fregistration%2Fresults%2F%3Fdomain%3Dadvancedmanufacturinginc.com"
+        },
+        {
+          "name": "NameSilo",
+          "url": "https://www.namesilo.com/domain/search-domains?query=advancedmanufacturinginc.com&rid=36a0644du"
+        },
+        {
+          "name": "Dynadot",
+          "url": "https://www.dynadot.com/domain/search?domain=advancedmanufacturinginc.com&rscreg=domainsifter"
+        }
+      ],
+      "rdap_status": [],
+      "rdap_expiration": null,
+      "availability_verified_at": "2026-12-15T10:12:46Z",
+      "first_seen_date": "2026-12-15",
+      "last_validated_date": "2026-12-15",
+      "days_listed": 0,
+      "cc_source_domain_count": null,
+      "cc_backlink_history": null,
+      "verdict": "Caution",
+      "wayback_unknown": null,
+      "wayback_unknown_attempts": null,
+      "snapshot_category": "parked",
+      "snapshot_classifier_version": "v3",
+      "phase2_reason": "real words clear industrial"
     },
     {
       "name": "dunegrasspictures.com",
@@ -11103,8 +11234,8 @@
       "rdap_expiration": null,
       "availability_verified_at": "2026-12-06T10:08:45Z",
       "first_seen_date": "2026-12-06",
-      "last_validated_date": "2026-12-14",
-      "days_listed": 8,
+      "last_validated_date": "2026-12-15",
+      "days_listed": 9,
       "cc_source_domain_count": null,
       "cc_backlink_history": [
         {
@@ -11167,8 +11298,8 @@
       "rdap_expiration": null,
       "availability_verified_at": "2026-12-06T10:06:45Z",
       "first_seen_date": "2026-12-06",
-      "last_validated_date": "2026-12-14",
-      "days_listed": 8,
+      "last_validated_date": "2026-12-15",
+      "days_listed": 9,
       "cc_source_domain_count": null,
       "cc_backlink_history": null,
       "verdict": "Caution",
@@ -11206,8 +11337,8 @@
       "rdap_expiration": null,
       "availability_verified_at": "2026-12-04T09:58:09Z",
       "first_seen_date": "2026-12-04",
-      "last_validated_date": "2026-12-14",
-      "days_listed": 10,
+      "last_validated_date": "2026-12-15",
+      "days_listed": 11,
       "cc_source_domain_count": null,
       "cc_backlink_history": null,
       "verdict": "Caution",
@@ -11245,8 +11376,8 @@
       "rdap_expiration": null,
       "availability_verified_at": "2026-12-03T10:02:53Z",
       "first_seen_date": "2026-12-03",
-      "last_validated_date": "2026-12-14",
-      "days_listed": 11,
+      "last_validated_date": "2026-12-15",
+      "days_listed": 12,
       "cc_source_domain_count": 0,
       "cc_backlink_history": [
         {
@@ -11309,8 +11440,8 @@
       "rdap_expiration": null,
       "availability_verified_at": "2026-12-03T10:02:58Z",
       "first_seen_date": "2026-12-03",
-      "last_validated_date": "2026-12-14",
-      "days_listed": 11,
+      "last_validated_date": "2026-12-15",
+      "days_listed": 12,
       "cc_source_domain_count": 4,
       "cc_backlink_history": [
         {
@@ -11344,72 +11475,8 @@
       "snapshot_category": "legitimate",
       "snapshot_classifier_version": "v3",
       "phase2_reason": "management consulting, professional"
-    },
-    {
-      "name": "precisioncontracting.net",
-      "tld": "net",
-      "dropped_date": "2026-11-29",
-      "wayback_snapshots": 877,
-      "wayback_last_snapshot": "2025-11-08",
-      "open_page_rank": 0.09,
-      "cert_history": null,
-      "previous_registrar": null,
-      "score": 30,
-      "registrars": [
-        {
-          "name": "Namecheap",
-          "url": "https://namecheap.pxf.io/WO655J?u=https%3A%2F%2Fwww.namecheap.com%2Fdomains%2Fregistration%2Fresults%2F%3Fdomain%3Dprecisioncontracting.net"
-        },
-        {
-          "name": "NameSilo",
-          "url": "https://www.namesilo.com/domain/search-domains?query=precisioncontracting.net&rid=36a0644du"
-        },
-        {
-          "name": "Dynadot",
-          "url": "https://www.dynadot.com/domain/search?domain=precisioncontracting.net&rscreg=domainsifter"
-        }
-      ],
-      "rdap_status": [],
-      "rdap_expiration": null,
-      "availability_verified_at": "2026-11-30T09:59:16Z",
-      "first_seen_date": "2026-11-30",
-      "last_validated_date": "2026-12-14",
-      "days_listed": 14,
-      "cc_source_domain_count": 0,
-      "cc_backlink_history": [
-        {
-          "release": "cc-main-2026-sep-oct-nov",
-          "source_domain_count": 0
-        },
-        {
-          "release": "cc-main-2026-aug-sep-oct",
-          "source_domain_count": 0
-        },
-        {
-          "release": "cc-main-2026-jul-aug-sep",
-          "source_domain_count": 0
-        },
-        {
-          "release": "cc-main-2026-jun-jul-aug",
-          "source_domain_count": 1
-        },
-        {
-          "release": "cc-main-2026-may-jun-jul",
-          "source_domain_count": 1
-        },
-        {
-          "release": "cc-main-2026-apr-may-jun",
-          "source_domain_count": 1
-        }
-      ],
-      "verdict": "Caution",
-      "wayback_unknown": null,
-      "wayback_unknown_attempts": null,
-      "snapshot_category": "legitimate",
-      "snapshot_classifier_version": "v3",
-      "phase2_reason": "service + quality, professional"
     }
   ],
-  "total_drops_scanned": 174932,
-  "total_candidates_evaluated": 2594
+  "total_drops_scanned": 185010,
+  "total_candidates_evaluated": 2528
 }
